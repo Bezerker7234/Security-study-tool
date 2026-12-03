@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Security+ SY0-701 Study Deck — Practice Test A</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            <path d="m9 12 2 2 4-4"/>
+          </svg>
+        </div>
+        <div>
+          <div class="title-row">
+            <h1>Security+ SY0-701 Study Deck</h1>
+            <span id="sessionBadge" class="session-badge">Pre-Assessment</span>
+          </div>
+          <p class="subtitle">Practice Test A · Interactive Triage &amp; Markdown Sync</p>
+        </div>
+      </div>
+
+      <div class="topbar-right">
+        <div class="stat-pills" id="statPills">
+          <span class="pill pill-missed"><strong id="statMissed">33</strong> Missed</span>
+          <span class="pill pill-flagged"><strong id="statFlagged">0</strong> Flagged</span>
+          <span class="pill pill-correct"><strong id="statCorrect">57</strong> Correct</span>
+          <span class="pill pill-unanswered hidden" id="pillUnanswered"><strong id="statUnanswered">0</strong> Left</span>
+          <span class="pill pill-study"><strong id="statStudy">33</strong> Study List</span>
+        </div>
+        <button id="exportBtn" class="btn btn-outline btn-sm hidden" title="Download Study List as Markdown">
+          Export .md
+        </button>
+        <button id="resetDataBtn" class="btn btn-outline btn-sm" title="Start a fresh 90-question attempt or restore pre-assessment data">
+          Reset Data
+        </button>
+        <button id="helpBtn" class="icon-btn" title="Keyboard Shortcuts (?)" aria-label="Keyboard Shortcuts">?</button>
+        <button id="themeBtn" class="icon-btn" title="Toggle Light/Dark Theme" aria-label="Toggle Theme">☀</button>
+      </div>
+    </header>
+
+    <section class="domain-strip" id="domainStrip" aria-label="Exam Domain Breakdown"></section>
+
+    <section class="toolbar" aria-label="Deck Controls">
+      <div class="mode-tabs" role="tablist">
+        <button class="tab active" data-mode="correct" role="tab" aria-selected="true">
+          Correct <span class="tab-count" id="countCorrect">57</span>
+        </button>
+        <button class="tab" data-mode="incorrect" role="tab" aria-selected="false">
+          Incorrect <span class="tab-count" id="countIncorrect">33</span>
+        </button>
+        <button class="tab" data-mode="study" role="tab" aria-selected="false">
+          Study List <span class="tab-count" id="countStudy">33</span>
+        </button>
+        <button class="tab" data-mode="all" role="tab" aria-selected="false">
+          All Items <span class="tab-count" id="countAll">90</span>
+        </button>
+      </div>
+
+      <div class="filter-group">
+        <select id="triageFilter" class="select-ctrl" aria-label="Filter Correct Items">
+          <option value="all">All Correct</option>
+          <option value="unflagged">Unflagged Only</option>
+          <option value="flagged">Flagged Only</option>
+        </select>
+
+        <select id="allStatusFilter" class="select-ctrl hidden" aria-label="Filter All Items by Status">
+          <option value="all">All Statuses</option>
+          <option value="unanswered">Unanswered Only</option>
+          <option value="missed">Missed Only</option>
+          <option value="correct">Correct Only</option>
+        </select>
+
+        <select id="domainFilter" class="select-ctrl" aria-label="Filter by Domain">
+          <option value="all">All Domains</option>
+        </select>
+
+        <div class="search-wrap">
+          <input id="searchInput" type="search" placeholder="Search questions, lessons, terms... (/)" aria-label="Search items" />
+        </div>
+
+        <button id="shuffleBtn" class="btn btn-ghost" title="Shuffle deck order">Shuffle</button>
+        <button id="resetQuizBtn" class="btn btn-ghost" title="Clear local retry selections on screen">Clear Retries</button>
+      </div>
+    </section>
+
+    <main class="stage">
+      <div id="emptyState" class="empty-state hidden">
+        <h2 id="emptyTitle">No matching questions</h2>
+        <p id="emptyDesc">Try clearing your search query or changing the active domain/filter.</p>
+        <div class="empty-actions">
+          <button id="clearFiltersBtn" class="btn btn-primary">Reset Filters</button>
+          <button id="goAllItemsBtn" class="btn btn-outline hidden">Go to All Items</button>
+        </div>
+      </div>
+
+      <article id="card" class="flashcard">
+        <div class="card-header">
+          <div class="card-meta-left">
+            <span class="item-badge" id="itemBadge">Item 10 of 90</span>
+            <span class="status-badge" id="statusBadge">Correct</span>
+            <span class="domain-chip" id="domainChip">1. General Security Concepts</span>
+          </div>
+
+          <div class="card-actions">
+            <button id="toggleStudyBtn" class="btn btn-flag">
+              <span id="toggleStudyIcon">+</span>
+              <span id="toggleStudyLabel">Add to Study List</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="lesson-row">
+          <span class="lesson-name" id="lessonName"></span>
+          <span class="objective-list" id="objectiveList"></span>
+        </div>
+
+        <div class="question-body" id="questionBody"></div>
+
+        <div class="options-grid" id="optionsGrid" role="group" aria-label="Answer Options"></div>
+
+        <div class="reveal-bar">
+          <button id="revealBtn" class="btn btn-primary">Reveal Answer &amp; Explanation <kbd>Space</kbd></button>
+          <span class="retry-feedback" id="retryFeedback"></span>
+        </div>
+
+        <div id="answerPanel" class="answer-panel hidden">
+          <div class="answer-summary">
+            <div><span class="label">Correct Answer:</span> <strong id="correctAnswerText"></strong></div>
+            <div id="prevAnswerWrap" class="hidden"><span class="label">Recorded Answer:</span> <span id="prevAnswerText"></span></div>
+          </div>
+          <p class="explanation-text" id="explanationText"></p>
+        </div>
+
+        <footer class="card-footer">
+          <button id="prevBtn" class="btn btn-outline">← Previous</button>
+          <div class="progress-center">
+            <span id="cardCounter">Card 1 of 57</span>
+            <select id="jumpSelect" class="select-ctrl select-compact" aria-label="Jump to item"></select>
+          </div>
+          <button id="nextBtn" class="btn btn-outline">Next →</button>
+        </footer>
+      </article>
+    </main>
+  </div>
+
+  <div id="resetModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="resetTitle">
+    <div class="modal-backdrop" data-close="resetModal"></div>
+    <div class="modal-content modal-reset">
+      <div class="modal-header">
+        <h2 id="resetTitle">Reset Study Data</h2>
+        <button class="icon-btn" data-close="resetModal" aria-label="Close">✕</button>
+      </div>
+      <p class="modal-desc">
+        Choose whether to start a blank 90-question run for a new user (or fresh retake) or restore the original pre-assessment results. Both options update your saved progress.
+      </p>
+      <div class="reset-options">
+        <button id="confirmFreshBtn" class="reset-choice">
+          <strong>Start Fresh (90 Unanswered Questions)</strong>
+          <span>Clears all progress to 0/90. Wrong answers automatically go to <em>Study List</em>; right answers go to <em>Correct</em> so you can triage lucky guesses.</span>
+        </button>
+        <button id="confirmRestoreBtn" class="reset-choice">
+          <strong>Restore Original Pre-Assessment (33 Missed / 57 Correct)</strong>
+          <span>Restores the initial Practice Test A baseline.</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div id="helpModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="helpTitle">
+    <div class="modal-backdrop" data-close="helpModal"></div>
+    <div class="modal-content modal-help">
+      <div class="modal-header">
+        <h2 id="helpTitle">Keyboard Shortcuts</h2>
+        <button class="icon-btn" data-close="helpModal" aria-label="Close">✕</button>
+      </div>
+      <ul class="shortcut-list">
+        <li><kbd>Space</kbd> <span>Reveal / hide answer &amp; explanation</span></li>
+        <li><kbd>←</kbd> / <kbd>→</kbd> <span>Previous / next card</span></li>
+        <li><kbd>1</kbd> – <kbd>4</kbd> <span>Select option A – D (records answer in Fresh Attempt mode)</span></li>
+        <li><kbd>S</kbd> <span>Add / remove current item in Study List</span></li>
+        <li><kbd>/</kbd> <span>Focus search box</span></li>
+        <li><kbd>Esc</kbd> <span>Close modal</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="./app.js"></script>
+</body>
+</html>

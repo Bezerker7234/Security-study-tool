@@ -1,0 +1,2884 @@
+[
+  {
+    "num": 1,
+    "original_status": "missed",
+    "original_user_answer": "C. Independent third-party audit",
+    "domain": "5. Security Program Management and Oversight",
+    "lesson": "Security Assessment and Testing \u2014 Audits and Assessments",
+    "objectives": [
+      "5. Security Program Management and Oversight \u2014 5.5. Explain types and purposes of audits and assessments."
+    ],
+    "question": "Marcus is the CEO of a large manufacturing company. He is concerned about the company\u2019s compliance obligations and wants reassurance about the effectiveness of the organization\u2019s internal controls. He is considering ordering an audit, but he isn\u2019t sure which type of audit would best meet his needs and would like to keep costs down. Which type of audit should Marcus consider for his needs?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "External audit"
+      },
+      {
+        "letter": "B",
+        "text": "Vulnerability assessment"
+      },
+      {
+        "letter": "C",
+        "text": "Independent third-party audit"
+      },
+      {
+        "letter": "D",
+        "text": "Internal audit"
+      }
+    ],
+    "correct_answer": "D. Internal audit",
+    "explanation": "Answer D is correct. Marcus\u2019s scenario is ideally suited to an internal audit. This is because internal audits are often conducted when management or the board of a company wishes to gain assurance that the company is meeting its compliance obligations. Furthermore, these audits are designed to identify control gaps in anticipation of a more formal external audit. While external audits and independent third-party audits can provide validation of an organization\u2019s controls, they are typically performed by outside auditing firms or other organizations, not the organization itself, and are more expensive. A vulnerability assessment is very limited in scope and would not uncover many types of compliance issues.",
+    "screenshot": null
+  },
+  {
+    "num": 2,
+    "original_status": "missed",
+    "original_user_answer": "B. Phishing",
+    "domain": "2. Threats, Vulnerabilities, and Mitigations",
+    "lesson": "Social Engineering and Password Attacks \u2014 Social Engineering and Human Vectors",
+    "objectives": [
+      "2. Threats, Vulnerabilities, and Mitigations \u2014 2.2. Explain common threat vectors and attack surfaces."
+    ],
+    "question": "Elena receives a text message asking her to contact the IRS due to unpaid taxes. When she calls the number in the text message, the person on the other end of the line attempts to get her to disclose her bank account number, Social Security number, and other personal information. What type of attack is this?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Vishing"
+      },
+      {
+        "letter": "B",
+        "text": "Phishing"
+      },
+      {
+        "letter": "C",
+        "text": "Spearphishing"
+      },
+      {
+        "letter": "D",
+        "text": "Smishing"
+      }
+    ],
+    "correct_answer": "D. Smishing",
+    "explanation": "Answer D is correct. Smishing is phishing over SMS or text messages. Phishing is typically done via email, whereas vishing is conducted via the phone. Spearphishing is done via email and is specifically targeted at individuals or small groups.",
+    "screenshot": null
+  },
+  {
+    "num": 3,
+    "original_status": "missed",
+    "original_user_answer": "B. $7,500",
+    "domain": "5. Security Program Management and Oversight",
+    "lesson": "Risk Management and Privacy \u2014 Analyzing Risk",
+    "objectives": [
+      "5. Security Program Management and Oversight \u2014 5.2. Explain elements of the risk management process."
+    ],
+    "question": "Derek is conducting a business impact assessment for his organization. He is attempting to determine the risk associated with a denial-of-service attack against his organization\u2019s datacenter. He consulted with various subject matter experts and determined that the attack would not cause any permanent damage to equipment, applications, or data. The primary damage would come in the form of lost revenue. Derek believes that the organization would lose $75,000 in revenue during a successful attack. Derek also consulted with his threat management vendor, who considered the probability of a successful attack against his organization and determined that there is a 10 percent chance of a successful attack in the next 12 months. What is the SLE in this scenario?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "$6,250"
+      },
+      {
+        "letter": "B",
+        "text": "$7,500"
+      },
+      {
+        "letter": "C",
+        "text": "$75,000"
+      },
+      {
+        "letter": "D",
+        "text": "$625"
+      }
+    ],
+    "correct_answer": "C. $75,000",
+    "explanation": "Answer C is correct. The single loss expectancy (SLE) is the amount of damage expected to occur as the result of a single successful attack. In this case, the scenario provides this information as $75,000.",
+    "screenshot": null
+  },
+  {
+    "num": 4,
+    "original_status": "correct",
+    "original_user_answer": "C. Decentralized",
+    "domain": "5. Security Program Management and Oversight",
+    "lesson": "Security Governance and Compliance \u2014 Security Governance",
+    "objectives": [
+      "5. Security Program Management and Oversight \u2014 5.1. Summarize elements of effective security governance."
+    ],
+    "question": "Which type of governance model uses a bottom-up approach where individual business units are delegated the authority to achieve cybersecurity objectives?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Compliance reporting"
+      },
+      {
+        "letter": "B",
+        "text": "Centralized"
+      },
+      {
+        "letter": "C",
+        "text": "Decentralized"
+      },
+      {
+        "letter": "D",
+        "text": "Anomalous"
+      }
+    ],
+    "correct_answer": "C. Decentralized",
+    "explanation": "Answer C is correct. Decentralized governance models use a bottom-up approach, where individual business units are delegated the authority to achieve cybersecurity objectives and then may do so in the manner they see fit. A centralized governance model uses a top-down approach, where a central authority creates policies and standards that are then enforced throughout the organization. Anomalous has to do with anomalous behavior. Employees should be aware of such behavior, whether it be risky, unexpected, or unintentional. Organizations need to engage in both internal and external compliance reporting to ensure that they meet the regulatory requirements and maintain transparency within the organization and with external stakeholders.",
+    "screenshot": null
+  },
+  {
+    "num": 5,
+    "original_status": "missed",
+    "original_user_answer": "B. Supply chain analysis",
+    "domain": "5. Security Program Management and Oversight",
+    "lesson": "Security Governance and Compliance \u2014 Third-Party Risk Management",
+    "objectives": [
+      "5. Security Program Management and Oversight \u2014 5.3. Explain the processes associated with third-party risk assessment and management."
+    ],
+    "question": "Owen is an IT manager at a mid-sized company, and he\u2019s tasked with selecting a vendor for their new cloud storage solution. The vendor will handle sensitive customer data and participate in critical business processes. As part of the vendor selection process, Owen is especially interested in a process that evaluates the vendor\u2019s financial stability, business reputation, product quality, and regulatory compliance. What process is Owen employing?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Penetration testing"
+      },
+      {
+        "letter": "B",
+        "text": "Supply chain analysis"
+      },
+      {
+        "letter": "C",
+        "text": "Vendor questionnaires"
+      },
+      {
+        "letter": "D",
+        "text": "Due diligence"
+      }
+    ],
+    "correct_answer": "D. Due diligence",
+    "explanation": "Answer D is correct. Owen is employing due diligence in his vendor selection process. This process involves thoroughly investigating potential vendors to ensure they meet the company\u2019s standards and requirements, such as financial stability, business reputation, and regulatory compliance. Penetration testing, on the other hand, refers to a method of evaluating a vendor\u2019s security by simulating attacks to identify vulnerabilities\u2014it is a part of the assessment but not the whole process that Owen is focusing on. Supply chain analysis refers to the analysis of risks associated with a vendor\u2019s own suppliers and doesn\u2019t specifically address the elements Owen is considering. Lastly, vendor questionnaires are tools used to regularly collect information about a vendor\u2019s practices and performance but do not provide the comprehensive evaluation that due diligence offers.",
+    "screenshot": null
+  },
+  {
+    "num": 6,
+    "original_status": "missed",
+    "original_user_answer": "B. MSA",
+    "domain": "5. Security Program Management and Oversight",
+    "lesson": "Security Governance and Compliance \u2014 Third-Party Risk Management",
+    "objectives": [
+      "5. Security Program Management and Oversight \u2014 5.3. Explain the processes associated with third-party risk assessment and management."
+    ],
+    "question": "Hannah is the procurement officer of a multi-division company. She is looking for an informal mechanism to document the relationship between her company and an internal service provider offering a service to a customer in a different business unit of the same company. Which type of agreement is most suitable for Hannah\u2019s needs?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "BPA"
+      },
+      {
+        "letter": "B",
+        "text": "MSA"
+      },
+      {
+        "letter": "C",
+        "text": "SLA"
+      },
+      {
+        "letter": "D",
+        "text": "MOU"
+      }
+    ],
+    "correct_answer": "D. MOU",
+    "explanation": "Answer D is correct. In this context, Hannah\u2019s need is best addressed by a memorandum of understanding (MOU). An MOU provides an informal means to document the relationship between separate parties, making it well-suited for situations involving different business units within the same company. On the other hand, a master service agreement (MSA) typically applies to extensive contracts with outside vendors over an extended time frame. Service level agreements (SLAs) delineate the conditions for services supplied by vendors, covering aspects such as performance metrics and available remedies if those metrics are not satisfied. This type of agreement is not usually utilized for internal relationships. Lastly, a business partners agreement (BPA) is used when two organizations agree to conduct business together in a partnership and would not apply in Hannah\u2019s intra-company situation.",
+    "screenshot": null
+  },
+  {
+    "num": 7,
+    "original_status": "correct",
+    "original_user_answer": "B. COPE",
+    "domain": "4. Security Operations",
+    "lesson": "Wireless and Mobile Security \u2014 Managing Secure Mobile Devices",
+    "objectives": [
+      "4. Security Operations \u2014 4.1. Given a scenario, apply common security techniques to computing resources."
+    ],
+    "question": "Victor needs to choose a mobile device deployment option for his organization. He wants to allow users to use devices that his organization selects and purchases for their own use. Which mobile solution should he select?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "BOYD"
+      },
+      {
+        "letter": "B",
+        "text": "COPE"
+      },
+      {
+        "letter": "C",
+        "text": "CYOD"
+      },
+      {
+        "letter": "D",
+        "text": "VDI"
+      }
+    ],
+    "correct_answer": "B. COPE",
+    "explanation": "Answer B is correct. The corporate-owned, personally enabled (COPE) model allows end users to use their devices for personal as well as corporate use while providing corporate control and management of the mobile devices. BYOD is a bring-your-own-device model, which can create challenges when users manage and maintain their devices. CYOD, or choose your own device, allows users to select their own device. Virtual desktop infrastructure (VDI) runs applications on a remote system, allowing separation of data and systems while providing functionality to remote devices, but it is heavily bandwidth- and application-dependent.",
+    "screenshot": null
+  },
+  {
+    "num": 8,
+    "original_status": "correct",
+    "original_user_answer": "D. Packet capture",
+    "domain": "4. Security Operations",
+    "lesson": "Monitoring and Incident Response \u2014 Incident Response Data and Tools",
+    "objectives": [
+      "4. Security Operations \u2014 4.9. Given a scenario, use data sources to support an investigation."
+    ],
+    "question": "Trevor is investigating a security incident and would like to review raw network traffic that was sent between systems during the incident. What would be the best source of information for this work?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "IPS logs"
+      },
+      {
+        "letter": "B",
+        "text": "NetFlow records"
+      },
+      {
+        "letter": "C",
+        "text": "Vulnerability scans"
+      },
+      {
+        "letter": "D",
+        "text": "Packet capture"
+      }
+    ],
+    "correct_answer": "D. Packet capture",
+    "explanation": "Answer D is correct. If packet captures are available, they would be the best source of information for Trevor, as they would contain the entire contents of the packets, including their payload. Vulnerability scans would not contain network traffic. NetFlow records only include header information and do not include payload data. IPS logs may contain limited packet data but only for packets that were flagged by the IPS for investigation.",
+    "screenshot": null
+  },
+  {
+    "num": 9,
+    "original_status": "missed",
+    "original_user_answer": "B. Destruction",
+    "domain": "1. General Security Concepts",
+    "lesson": "Today's Security Professional \u2014 Data Protection",
+    "objectives": [
+      "1. General Security Concepts \u2014 1.4. Explain the importance of using appropriate cryptographic solutions.",
+      "3. Security Architecture \u2014 3.3. Compare and contrast concepts and strategies to protect data."
+    ],
+    "question": "Nolan is reviewing a database containing records of customer purchases and comes across the following table. What data minimization technique has **most** likely been used on the credit card information in this table?\n\n| Order Number | Amount | Date | Credit Card Number |\n| --- | --- | --- | --- |\n| 1023 | $98,804 | 11/26/2023 | 1 |\n| 1024 | $41,273 | 3/25/2023 | 2 |\n| 1025 | $54,492 | 4/8/2023 | 3 |\n| 1026 | $58,886 | 6/30/2023 | 4 |\n| 1027 | $2,854 | 4/13/2023 | 5 |\n| 1028 | $30,300 | 10/6/2023 | 6 |\n| 1029 | $8,379 | 12/2/2023 | 7 |\n| 1030 | $28,700 | 1/28/2023 | 8 |",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hashing"
+      },
+      {
+        "letter": "B",
+        "text": "Destruction"
+      },
+      {
+        "letter": "C",
+        "text": "Tokenization"
+      },
+      {
+        "letter": "D",
+        "text": "Masking"
+      }
+    ],
+    "correct_answer": "C. Tokenization",
+    "explanation": "Answer C is correct. This data is most likely tokenized. It appears to have been replaced with a sequential identifier that might be used to reference a credit card number contained in a lookup table. If the data had been hashed, it would contain fixed-length hash values. If the data had been masked, it would contain placeholder characters, such as asterisks or Xs.",
+    "screenshot": null
+  },
+  {
+    "num": 10,
+    "original_status": "correct",
+    "original_user_answer": "C. Physical",
+    "domain": "1. General Security Concepts",
+    "lesson": "Today's Security Professional \u2014 Implementing Security Controls",
+    "objectives": [
+      "1. General Security Concepts \u2014 1.1. Compare and contrast various types of security controls."
+    ],
+    "question": "Arthur is evaluating the security of his organization\u2019s datacenters and notices that there is a hole in the barbed wire fence protecting the facility. What type of control flaw has Arthur identified?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Corrective"
+      },
+      {
+        "letter": "B",
+        "text": "Detective"
+      },
+      {
+        "letter": "C",
+        "text": "Physical"
+      },
+      {
+        "letter": "D",
+        "text": "Compensating"
+      }
+    ],
+    "correct_answer": "C. Physical",
+    "explanation": "Answer C is correct. A fence is an example of physical control. Arthur has identified a deficiency in physical control that may be remediated by repairing the fence. Detective control helps pinpoint errors after an event has taken place. Corrective controls make up for errors and help restore functions. A compensating control is an alternative method with which to implement an alternative substitute control in place of a complicated one that would take longer to implement.",
+    "screenshot": null
+  },
+  {
+    "num": 11,
+    "original_status": "missed",
+    "original_user_answer": "B. Northstar Logistics considers cybersecurity and compliance to be of critical importance to the business.",
+    "domain": "5. Security Program Management and Oversight",
+    "lesson": "Security Governance and Compliance \u2014 Understanding Policy Documents",
+    "objectives": [
+      "5. Security Program Management and Oversight \u2014 5.1. Summarize elements of effective security governance."
+    ],
+    "question": "Lauren is reviewing a draft of the Northstar Logistics information security policy. Which one of the following statements would be more appropriately placed in a different document?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "The chief information security officer is granted the authority to create specific requirements that implement this policy."
+      },
+      {
+        "letter": "B",
+        "text": "Northstar Logistics considers cybersecurity and compliance to be of critical importance to the business."
+      },
+      {
+        "letter": "C",
+        "text": "All access to financial systems must use multifactor authentication for remote connections."
+      },
+      {
+        "letter": "D",
+        "text": "Northstar Logistics designates the chief information security officer as the individual with primary responsibility for information security."
+      }
+    ],
+    "correct_answer": "C. All access to financial systems must use multifactor authentication for remote connections.",
+    "explanation": "Answer C is correct. It is normal to find statements in an information security policy that declare the importance of cybersecurity to the organization, designate a specific individual as responsible for the cybersecurity function, and grant that individual authority over cybersecurity. Specific requirements, such as requiring multifactor authentication for financial systems, would be more appropriately placed in a standard than a policy.",
+    "screenshot": null
+  },
+  {
+    "num": 12,
+    "original_status": "correct",
+    "original_user_answer": "D. Application deny list",
+    "domain": "4. Security Operations",
+    "lesson": "Monitoring and Incident Response \u2014 Mitigation and Recovery",
+    "objectives": [
+      "4. Security Operations \u2014 4.8. Explain appropriate incident response activities."
+    ],
+    "question": "Denise wants to prevent her users from installing specific games on her organization\u2019s computers. Which feature can she use to prevent known applications from being installed?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "HIPS"
+      },
+      {
+        "letter": "B",
+        "text": "Application allow list"
+      },
+      {
+        "letter": "C",
+        "text": "HIDS"
+      },
+      {
+        "letter": "D",
+        "text": "Application deny list"
+      }
+    ],
+    "correct_answer": "D. Application deny list",
+    "explanation": "Answer D is correct. An application deny list feature blocks specific applications or files from being run or installed on a computer. An application allow list allows for the installation and running of the specified applications or files that are allowed. A host intrusion detection or prevention system (HIDS or HIPS) will not prevent application installation.",
+    "screenshot": null
+  },
+  {
+    "num": 13,
+    "original_status": "correct",
+    "original_user_answer": "B. The vendor\u2019s financial stability, reputation, product quality, and regulatory compliance",
+    "domain": "5. Security Program Management and Oversight",
+    "lesson": "Security Governance and Compliance \u2014 Third-Party Risk Management",
+    "objectives": [
+      "5. Security Program Management and Oversight \u2014 5.3. Explain the processes associated with third-party risk assessment and management."
+    ],
+    "question": "Nadia, a cybersecurity analyst at a medium-sized firm, is in the process of evaluating a new vendor that will handle sensitive data for her organization. What factors are most important for Nadia to consider during this vendor selection process?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "The vendor\u2019s marketing strategy and brand recognition"
+      },
+      {
+        "letter": "B",
+        "text": "The vendor\u2019s financial stability, reputation, product quality, and regulatory compliance"
+      },
+      {
+        "letter": "C",
+        "text": "The number of employees the vendor has and the location of the vendor\u2019s headquarters"
+      },
+      {
+        "letter": "D",
+        "text": "The vendor\u2019s total sales in the previous fiscal year and projected growth"
+      }
+    ],
+    "correct_answer": "B. The vendor\u2019s financial stability, reputation, product quality, and regulatory compliance",
+    "explanation": "Answer B is correct. The vendor\u2019s financial stability, reputation, product quality, and regulatory compliance are pertinent because these factors will help Nadia assess the reliability, credibility, and compliance of the vendor, particularly considering they will be handling sensitive data. Choosing based on the vendor\u2019s marketing strategy and brand recognition can be misleading as these do not necessarily reflect the vendor\u2019s security practices, regulatory compliance, or quality of service. The vendor\u2019s number of employees and the location of the vendor\u2019s headquarters are not directly indicative of their suitability to handle sensitive data or their compliance with relevant regulations. Similarly, the vendor\u2019s total sales in the previous fiscal year and projected growth might provide an overview of their business performance but does not shed light on their security measures, compliance status, or how well they can protect sensitive data.",
+    "screenshot": null
+  },
+  {
+    "num": 14,
+    "original_status": "correct",
+    "original_user_answer": "A. Bollards",
+    "domain": "1. General Security Concepts",
+    "lesson": "Resilience and Physical Security \u2014 Physical Security Controls",
+    "objectives": [
+      "1. General Security Concepts \u2014 1.2. Summarize fundamental security concepts."
+    ],
+    "question": "Rachel is designing the physical security controls for her organization\u2019s new building. She would like to ensure that the front doors are protected from a vehicle being used to ram through them. Which physical security control can Rachel effectively utilize?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Bollards"
+      },
+      {
+        "letter": "B",
+        "text": "Fences"
+      },
+      {
+        "letter": "C",
+        "text": "Moats"
+      },
+      {
+        "letter": "D",
+        "text": "Walls"
+      }
+    ],
+    "correct_answer": "A. Bollards",
+    "explanation": "Answer A is correct. Bollards are pillars or other structures placed in designated locations to prevent vehicles from passing through an area. Many bollards look like metal poles, concrete pillars, planters, large boulders, and other structures can also serve as bollards. A moat is not a typical security control unless your organization has a castle, and walls and fences are more frequently used to prevent access by people.",
+    "screenshot": null
+  },
+  {
+    "num": 15,
+    "original_status": "correct",
+    "original_user_answer": "C. Samuel\u2019s public key",
+    "domain": "1. General Security Concepts",
+    "lesson": "Cryptography and the PKI \u2014 Digital Signatures",
+    "objectives": [
+      "1. General Security Concepts \u2014 1.4. Explain the importance of using appropriate cryptographic solutions."
+    ],
+    "question": "Chloe received a digitally signed message from Samuel and would like to verify the digital signature. What key should she use to perform this verification?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Chloe\u2019s public key"
+      },
+      {
+        "letter": "B",
+        "text": "Chloe\u2019s private key"
+      },
+      {
+        "letter": "C",
+        "text": "Samuel\u2019s public key"
+      },
+      {
+        "letter": "D",
+        "text": "Samuel\u2019s private key"
+      }
+    ],
+    "correct_answer": "C. Samuel\u2019s public key",
+    "explanation": "Answer C is correct. The recipient of a digitally signed message may verify the digital signature by decrypting it with the public key of the individual who signed the message.",
+    "screenshot": null
+  },
+  {
+    "num": 16,
+    "original_status": "missed",
+    "original_user_answer": "A. All of these",
+    "domain": "4. Security Operations",
+    "lesson": "Digital Forensics \u2014 Digital Forensic Concepts",
+    "objectives": [
+      "4. Security Operations \u2014 4.8. Explain appropriate incident response activities."
+    ],
+    "question": "The organization that Brenda works for has been sent a legal hold notice. What actions must they take?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "All of these"
+      },
+      {
+        "letter": "B",
+        "text": "They should not delete or destroy electronic or paper documents related to the legal case that is in process."
+      },
+      {
+        "letter": "C",
+        "text": "They must send machines, documents, and files that may be relevant to the legal case in process to the opposing counsel."
+      },
+      {
+        "letter": "D",
+        "text": "They must immediately stop performing the actions described in the legal hold document."
+      }
+    ],
+    "correct_answer": "B. They should not delete or destroy electronic or paper documents related to the legal case that is in process.",
+    "explanation": "Answer B is correct. A legal hold is a notification that litigation is in progress or active and that data and documents related to the case must be preserved. Legal holds are used to ensure that information relevant to the case is not lost or destroyed. It does not require the organization to send machines, documents, or files, and it does not require actions to cease unless there are automated or manual destruction processes or others that might cause the loss of case-related information.",
+    "screenshot": null
+  },
+  {
+    "num": 17,
+    "original_status": "correct",
+    "original_user_answer": "C. TPM",
+    "domain": "1. General Security Concepts",
+    "lesson": "Endpoint Security \u2014 Protecting Endpoints",
+    "objectives": [
+      "1. General Security Concepts \u2014 1.4. Explain the importance of using appropriate cryptographic solutions."
+    ],
+    "question": "Walter wants to implement a trusted boot and knows that he needs to make sure that his workstations and laptops have the appropriate hardware to support it. What hardware should he ensure is built into the systems he is purchasing?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "IPS"
+      },
+      {
+        "letter": "B",
+        "text": "HSM"
+      },
+      {
+        "letter": "C",
+        "text": "TPM"
+      },
+      {
+        "letter": "D",
+        "text": "NGFW"
+      }
+    ],
+    "correct_answer": "C. TPM",
+    "explanation": "Answer C is correct. A Trusted Platform Module (TPM) is used by UEFI as part of the boot process to validate the boot objects and programs or to document what is started so that boot attestation can occur. A hardware security module (HSM) is used to create, store, and manage encryption keys and certificates. An intrusion prevention system (IPS) and a next-generation firewall (NGFW) are both network security devices.",
+    "screenshot": null
+  },
+  {
+    "num": 18,
+    "original_status": "correct",
+    "original_user_answer": "A. Trojan",
+    "domain": "2. Threats, Vulnerabilities, and Mitigations",
+    "lesson": "Malicious Code \u2014 Malware",
+    "objectives": [
+      "2. Threats, Vulnerabilities, and Mitigations \u2014 2.4. Given a scenario, analyze indicators of malicious activity."
+    ],
+    "question": "One of Julian\u2019s staff members has malware on their PC. They claim that they downloaded only a spreadsheet tool and not malware. What type of malware have they encountered if the malware was designed to look legitimate but was actually malicious?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Trojan"
+      },
+      {
+        "letter": "B",
+        "text": "Virus"
+      },
+      {
+        "letter": "C",
+        "text": "Worm"
+      },
+      {
+        "letter": "D",
+        "text": "Rootkit"
+      }
+    ],
+    "correct_answer": "A. Trojan",
+    "explanation": "Answer A is correct. Trojans, or Trojan horses, are malware designed to appear legitimate but that are actually malicious. Viruses require human interaction to spread, whereas worms propagate on their own via networks, often targeting vulnerable services. Rootkits help attackers obtain and maintain persistent access to systems.",
+    "screenshot": null
+  },
+  {
+    "num": 19,
+    "original_status": "missed",
+    "original_user_answer": "B. Configuring inappropriate access controls",
+    "domain": "2. Threats, Vulnerabilities, and Mitigations",
+    "lesson": "Cybersecurity Threat Landscape \u2014 Exploring Cybersecurity Threats",
+    "objectives": [
+      "2. Threats, Vulnerabilities, and Mitigations \u2014 2.1. Compare and contrast common threat actors and motivations."
+    ],
+    "question": "Which one of the following situations would be described as Shadow IT?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Using a product discontinued by the vendor"
+      },
+      {
+        "letter": "B",
+        "text": "Configuring inappropriate access controls"
+      },
+      {
+        "letter": "C",
+        "text": "Hiring an unqualified systems administrator"
+      },
+      {
+        "letter": "D",
+        "text": "Using an unapproved code repository"
+      }
+    ],
+    "correct_answer": "D. Using an unapproved code repository",
+    "explanation": "Answer D is correct. All of these situations pose a security risk. However, only the use of an unapproved code repository fits the definition of shadow IT\u2014the adoption and use of unapproved technologies by an organization\u2019s employees.",
+    "screenshot": null
+  },
+  {
+    "num": 20,
+    "original_status": "correct",
+    "original_user_answer": "D. Security group",
+    "domain": "3. Security Architecture",
+    "lesson": "Cloud and Virtualization Security \u2014 Cloud Infrastructure Components",
+    "objectives": [
+      "3. Security Architecture \u2014 3.1. Compare and contrast security implications of different architecture models."
+    ],
+    "question": "Diane is migrating a system from an on-premises environment to an IaaS provider. The system is currently protected using network firewall rules that limit remote access. What cloud control can Diane use to achieve this same objective?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Resource policy"
+      },
+      {
+        "letter": "B",
+        "text": "CASB"
+      },
+      {
+        "letter": "C",
+        "text": "HSM"
+      },
+      {
+        "letter": "D",
+        "text": "Security group"
+      }
+    ],
+    "correct_answer": "D. Security group",
+    "explanation": "Answer D is correct. Security groups are used to limit network access to a server instance in the cloud. They are the equivalent of network firewall rules in an on-premises environment.",
+    "screenshot": null
+  },
+  {
+    "num": 21,
+    "original_status": "missed",
+    "original_user_answer": "A. An ARPjacking",
+    "domain": "2. Threats, Vulnerabilities, and Mitigations",
+    "lesson": "Network Security \u2014 Network Attacks",
+    "objectives": [
+      "2. Threats, Vulnerabilities, and Mitigations \u2014 2.4. Given a scenario, analyze indicators of malicious activity."
+    ],
+    "question": "In the following diagram, a connection between two systems has been redirected by an attacker. The attacker has spoofed ARP packets to make it so that responses to the legitimate server are instead sent to a system that the attacker controls. When traffic is sent to that system, the attacker reads and potentially modifies the traffic before passing it along to the server, then sends back responses from the server after reviewing or modifying them as well. What type of attack is this?\n\n> **Figure A (Traffic Redirection Diagram):**\n> [DIAGRAM:on-path]\n> - **Original connection:** Client Workstation \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u25b6 Legitimate Server\n> - **Modified connection:** Client Workstation \u2500\u2500\u25b6 Attacker System \u2500\u2500\u25b6 Legitimate Server",
+    "options": [
+      {
+        "letter": "A",
+        "text": "An ARPjacking"
+      },
+      {
+        "letter": "B",
+        "text": "A TCP redirect attack"
+      },
+      {
+        "letter": "C",
+        "text": "An on-path attack"
+      },
+      {
+        "letter": "D",
+        "text": "A disassociation attack"
+      }
+    ],
+    "correct_answer": "C. An on-path attack",
+    "explanation": "Answer C is correct. This is one form of an on-path attack, an attack that redirects traffic to a system or device controlled by the attacker, which can then take action on network traffic originally destined for another system. Disassociation attacks focus on causing Wi-Fi devices to drop their connection and try to reconnect to an access point.",
+    "screenshot": null
+  },
+  {
+    "num": 22,
+    "original_status": "correct",
+    "original_user_answer": "D. Partially known",
+    "domain": "5. Security Program Management and Oversight",
+    "lesson": "Security Assessment and Testing \u2014 Penetration Testing",
+    "objectives": [
+      "5. Security Program Management and Oversight \u2014 5.5. Explain types and purposes of audits and assessments."
+    ],
+    "question": "Clara, a security consultant, is hired by a company to conduct a penetration test. The company provides her with a high-level network diagram but no further details about the systems or configuration. What type of environment test is Clara likely to conduct?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Fully known"
+      },
+      {
+        "letter": "B",
+        "text": "Known"
+      },
+      {
+        "letter": "C",
+        "text": "Unknown"
+      },
+      {
+        "letter": "D",
+        "text": "Partially known"
+      }
+    ],
+    "correct_answer": "D. Partially known",
+    "explanation": "Answer D is correct. In this scenario, Clara has been provided with some information about the environment\u2014a high-level network diagram but not full details about the systems or configuration. This corresponds to a partially known environment test. Known environment tests provide the tester with full knowledge of the technology, configurations, and settings. Unknown environment tests provide no information about the environment, and the tester has to discover vulnerabilities as an attacker would. A fully known environment test is not a recognized classification in penetration testing; hence, it is not a valid choice.",
+    "screenshot": null
+  },
+  {
+    "num": 23,
+    "original_status": "correct",
+    "original_user_answer": "B. Technical",
+    "domain": "1. General Security Concepts",
+    "lesson": "Today's Security Professional \u2014 Implementing Security Controls",
+    "objectives": [
+      "1. General Security Concepts \u2014 1.1. Compare and contrast various types of security controls."
+    ],
+    "question": "Caleb is developing the architecture for a new data loss prevention system that his organization will use to prevent the exfiltration of sensitive information over the network. What category of control is Caleb implementing?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Operational"
+      },
+      {
+        "letter": "B",
+        "text": "Technical"
+      },
+      {
+        "letter": "C",
+        "text": "Managerial"
+      },
+      {
+        "letter": "D",
+        "text": "Detective"
+      }
+    ],
+    "correct_answer": "B. Technical",
+    "explanation": "Answer B is correct. The control categories are technical, operational, managerial, and physical. Data loss prevention systems use technology to achieve security control objectives and are, therefore, technical controls.",
+    "screenshot": null
+  },
+  {
+    "num": 24,
+    "original_status": "correct",
+    "original_user_answer": "B. Masking",
+    "domain": "1. General Security Concepts",
+    "lesson": "Today's Security Professional \u2014 Data Protection",
+    "objectives": [
+      "1. General Security Concepts \u2014 1.4. Explain the importance of using appropriate cryptographic solutions.",
+      "3. Security Architecture \u2014 3.3. Compare and contrast concepts and strategies to protect data."
+    ],
+    "question": "Evan recently verified that the cash registers in his retail stores are printing only the last four digits of credit card numbers on receipts, replacing all the other digits with asterisks. The receipt does contain the customer\u2019s name and signature. What type of control has he implemented?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Tokenization"
+      },
+      {
+        "letter": "B",
+        "text": "Masking"
+      },
+      {
+        "letter": "C",
+        "text": "Deidentification"
+      },
+      {
+        "letter": "D",
+        "text": "Purging"
+      }
+    ],
+    "correct_answer": "B. Masking",
+    "explanation": "Answer B is correct. This is an example of data masking, removing enough digits from sensitive information to render it nonsensitive. Tokenization would replace the existing number with an unrelated number. Purging would remove the data completely. The data is not deidentified because the customer\u2019s name appears on the receipt.",
+    "screenshot": null
+  },
+  {
+    "num": 25,
+    "original_status": "correct",
+    "original_user_answer": "C. Procedure",
+    "domain": "5. Security Program Management and Oversight",
+    "lesson": "Security Governance and Compliance \u2014 Understanding Policy Documents",
+    "objectives": [
+      "5. Security Program Management and Oversight \u2014 5.1. Summarize elements of effective security governance."
+    ],
+    "question": "Miles is drafting a document that provides a detailed step-by-step process that users may follow to connect to the VPN from remote locations. Alternatively, users may ask IT to help them configure the connection. What term best describes this document?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Standard"
+      },
+      {
+        "letter": "B",
+        "text": "Guideline"
+      },
+      {
+        "letter": "C",
+        "text": "Procedure"
+      },
+      {
+        "letter": "D",
+        "text": "Policy"
+      }
+    ],
+    "correct_answer": "C. Procedure",
+    "explanation": "Answer C is correct. A procedure offers a step-by-step process for completing a cybersecurity activity. The VPN instructions that Miles is creating are best described using this term. Policies are the overarching security objectives of an organization. Standards follow through on implementing security policies. And guidelines are recommended ways of carrying out a task.",
+    "screenshot": null
+  },
+  {
+    "num": 26,
+    "original_status": "missed",
+    "original_user_answer": "A. IaaS",
+    "domain": "3. Security Architecture",
+    "lesson": "Cloud and Virtualization Security \u2014 Exploring the Cloud",
+    "objectives": [
+      "3. Security Architecture \u2014 3.1. Compare and contrast security implications of different architecture models."
+    ],
+    "question": "Logan is using a service where a cloud provider offers a platform that executes his code in response to discrete events. He is billed based on the actual resources consumed during each code execution event. What term **best** describes this service?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "IaaS"
+      },
+      {
+        "letter": "B",
+        "text": "FaaS"
+      },
+      {
+        "letter": "C",
+        "text": "PaaS"
+      },
+      {
+        "letter": "D",
+        "text": "SaaS"
+      }
+    ],
+    "correct_answer": "B. FaaS",
+    "explanation": "Answer B is correct. This is an example of function-as-a-service (FaaS) computing, a subset of platform-as-a-service (PaaS). Although both terms may be used to describe the service Logan uses, the best answer is FaaS because it is more specific.",
+    "screenshot": null
+  },
+  {
+    "num": 27,
+    "original_status": "correct",
+    "original_user_answer": "C. Unskilled attacker",
+    "domain": "2. Threats, Vulnerabilities, and Mitigations",
+    "lesson": "Cybersecurity Threat Landscape \u2014 Exploring Cybersecurity Threats",
+    "objectives": [
+      "2. Threats, Vulnerabilities, and Mitigations \u2014 2.1. Compare and contrast common threat actors and motivations."
+    ],
+    "question": "Which one of the following threat actors typically has the lowest level of sophistication?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Nation-state"
+      },
+      {
+        "letter": "B",
+        "text": "Hacktivist"
+      },
+      {
+        "letter": "C",
+        "text": "Unskilled attacker"
+      },
+      {
+        "letter": "D",
+        "text": "Organized crime"
+      }
+    ],
+    "correct_answer": "C. Unskilled attacker",
+    "explanation": "Answer C is correct. Unskilled attackers are unsophisticated by definition. They simply use tools that are available for download and lack technical expertise. The other attack sources listed here range in sophistication, but all are more sophisticated than unskilled attackers.",
+    "screenshot": null
+  },
+  {
+    "num": 28,
+    "original_status": "correct",
+    "original_user_answer": "D. Data in use",
+    "domain": "3. Security Architecture",
+    "lesson": "Today's Security Professional \u2014 Data Protection",
+    "objectives": [
+      "3. Security Architecture \u2014 3.3. Compare and contrast concepts and strategies to protect data."
+    ],
+    "question": "What term best describes data that is in the memory of a computer system?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Data in transit"
+      },
+      {
+        "letter": "B",
+        "text": "Data at rest"
+      },
+      {
+        "letter": "C",
+        "text": "Data in storage"
+      },
+      {
+        "letter": "D",
+        "text": "Data in use"
+      }
+    ],
+    "correct_answer": "D. Data in use",
+    "explanation": "Answer D is correct. Data in processing, or data in use, is data that is actively in use by a computer system. Data being sent over a network is data in transit. Data at rest is stored data that resides on hard drives, on tapes, in the cloud, or on other storage media.",
+    "screenshot": null
+  },
+  {
+    "num": 29,
+    "original_status": "correct",
+    "original_user_answer": "C. Risk mitigation",
+    "domain": "5. Security Program Management and Oversight",
+    "lesson": "Risk Management and Privacy \u2014 Managing Risk",
+    "objectives": [
+      "5. Security Program Management and Oversight \u2014 5.2. Explain elements of the risk management process."
+    ],
+    "question": "Keith recently conducted a comprehensive security review of his organization. He identified the 25 top risks to the organization and is pursuing different risk management strategies for each of these risks. In some cases, he is using multiple strategies to address a single risk. His goal is to reduce the overall level of risk so that it lies within his organization\u2019s risk tolerance. Keith decides that the organization should integrate a threat intelligence feed with the firewall. What type of risk management strategy is this?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Risk transference"
+      },
+      {
+        "letter": "B",
+        "text": "Risk acceptance"
+      },
+      {
+        "letter": "C",
+        "text": "Risk mitigation"
+      },
+      {
+        "letter": "D",
+        "text": "Risk avoidance"
+      }
+    ],
+    "correct_answer": "C. Risk mitigation",
+    "explanation": "Answer C is correct. The use of a threat intelligence feed to block connections at the firewall reduces the likelihood of a successful attack and is, therefore, a risk mitigation activity. Risk acceptance would be if Keith decides not to implement any measures against the risk. Risk avoidance would be if the organization ceased to conduct business. Risk transference would be if Keith purchased a cyber insurance policy against the risk.",
+    "screenshot": null
+  },
+  {
+    "num": 30,
+    "original_status": "missed",
+    "original_user_answer": "D. It is the non-routable IP address used for the load balancer that allows it to look like many systems.",
+    "domain": "3. Security Architecture",
+    "lesson": "Network Security \u2014 Designing Secure Networks",
+    "objectives": [
+      "3. Security Architecture \u2014 3.2. Given a scenario, apply security principles to secure enterprise infrastructure."
+    ],
+    "question": "What is the virtual IP for a load balancer used for?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "It is the front-facing IP address for the load-balancing instance."
+      },
+      {
+        "letter": "B",
+        "text": "It is the IP address used inside the load balancer to communicate with the load-balanced systems."
+      },
+      {
+        "letter": "C",
+        "text": "It is the set of TCP ports used to allow systems to be identified behind the load balancer."
+      },
+      {
+        "letter": "D",
+        "text": "It is the non-routable IP address used for the load balancer that allows it to look like many systems."
+      }
+    ],
+    "correct_answer": "A. It is the front-facing IP address for the load-balancing instance.",
+    "explanation": "Answer A is correct. A virtual IP (VIP) for a load balancer is the IP address that it uses to present to the world. Client systems connect to the VIP, which is then used to distribute traffic to servers behind the load balancer. It is not the internal IP address; it is not typically a non-routable IP address because client systems need to get to it, and it is an IP address, not a TCP port.",
+    "screenshot": null
+  },
+  {
+    "num": 31,
+    "original_status": "missed",
+    "original_user_answer": "D. LDAP",
+    "domain": "2. Threats, Vulnerabilities, and Mitigations",
+    "lesson": "Application Security \u2014 Injection Vulnerabilities",
+    "objectives": [
+      "2. Threats, Vulnerabilities, and Mitigations \u2014 2.3. Explain various types of vulnerabilities."
+    ],
+    "question": "Which one of the following environments is **least** susceptible to an injection attack?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "XML"
+      },
+      {
+        "letter": "B",
+        "text": "CASB"
+      },
+      {
+        "letter": "C",
+        "text": "SQL"
+      },
+      {
+        "letter": "D",
+        "text": "LDAP"
+      }
+    ],
+    "correct_answer": "B. CASB",
+    "explanation": "Answer B is correct. The Lightweight Directory Access Protocol (LDAP), Structured Query Language (SQL), and Extensible Markup Language (XML) are all command-driven languages that are susceptible to injection attacks. Cloud access security brokers (CASBs) are security platforms that do not typically have injection vulnerabilities.",
+    "screenshot": null
+  },
+  {
+    "num": 32,
+    "original_status": "correct",
+    "original_user_answer": "A. VM sprawl",
+    "domain": "2. Threats, Vulnerabilities, and Mitigations",
+    "lesson": "Cloud and Virtualization Security \u2014 Cloud Security Issues",
+    "objectives": [
+      "2. Threats, Vulnerabilities, and Mitigations \u2014 2.3. Explain various types of vulnerabilities."
+    ],
+    "question": "Colin is attempting to manage the cloud server instances used by his organization. They do not currently tag cloud resources with the identity of the responsible individual. What is the primary risk of not better controlling this situation?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "VM sprawl"
+      },
+      {
+        "letter": "B",
+        "text": "VM escaping"
+      },
+      {
+        "letter": "C",
+        "text": "Hypervisor breach"
+      },
+      {
+        "letter": "D",
+        "text": "Improper permissions"
+      }
+    ],
+    "correct_answer": "A. VM sprawl",
+    "explanation": "Answer A is correct. Virtual machine (VM) sprawl occurs when IaaS users create virtual service instances and then forget about them or abandon them, leaving them to accrue costs and accumulate security issues over time. Organizations should maintain instance awareness to avoid VM sprawl issues. VM escaping is where an attacker escapes the isolation of a virtual machine and gets access to the underlying operating system and other VMs on the same physical machine. Hypervisor breaches are cases where an attacker is able to compromise the hypervisor of a virtualization platform and gain access to the virtual machine and/or the underlying operating system. Improper permission settings occur when users receive privileges that are not necessary to carry out their job functions.",
+    "screenshot": null
+  },
+  {
+    "num": 33,
+    "original_status": "correct",
+    "original_user_answer": "A. Metasploit",
+    "domain": "5. Security Program Management and Oversight",
+    "lesson": "Security Assessment and Testing \u2014 Penetration Testing",
+    "objectives": [
+      "5. Security Program Management and Oversight \u2014 5.5. Explain types and purposes of audits and assessments."
+    ],
+    "question": "Which one of the following tools is an exploitation framework commonly used by penetration testers?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Metasploit"
+      },
+      {
+        "letter": "B",
+        "text": "Aircrack-ng"
+      },
+      {
+        "letter": "C",
+        "text": "Wireshark"
+      },
+      {
+        "letter": "D",
+        "text": "SET"
+      }
+    ],
+    "correct_answer": "A. Metasploit",
+    "explanation": "Answer A is correct. Metasploit is the most popular exploitation framework used by penetration testers. Wireshark is a protocol analyzer. Aircrack-ng is a wireless network security testing tool. The Social Engineer\u2019s Toolkit (SET) is a framework for conducting social engineering attacks.",
+    "screenshot": null
+  },
+  {
+    "num": 34,
+    "original_status": "missed",
+    "original_user_answer": "D. Stateful packet inspection firewall",
+    "domain": "3. Security Architecture",
+    "lesson": "Application Security \u2014 Application Security Controls",
+    "objectives": [
+      "3. Security Architecture \u2014 3.2. Given a scenario, apply security principles to secure enterprise infrastructure."
+    ],
+    "question": "The business-critical web application that Tessa runs for her organization has a known zero-day flaw in it that involves SQL injection (SQLi). If Tessa has a sample code showing the SQL injection, what type of network security device can she use to protect her application even if a patch isn\u2019t available yet?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "SQL transmogrifier"
+      },
+      {
+        "letter": "B",
+        "text": "WAF"
+      },
+      {
+        "letter": "C",
+        "text": "Injection guard"
+      },
+      {
+        "letter": "D",
+        "text": "Stateful packet inspection firewall"
+      }
+    ],
+    "correct_answer": "B. WAF",
+    "explanation": "Answer B is correct. A web application firewall (WAF) can do exactly what Tessa needs. WAF software and hardware specialize in protecting web applications by analyzing traffic sent to the web application and blocking known malicious traffic and traffic patterns. Tessa can write a detection that will match the malicious SQL code from the zero-day attack while being careful not to write an overly broad or overly narrow detection. Once it\u2019s deployed, she can continue to run her web application until a patch is released while remaining safe because of her WAF. Stateful packet inspection firewalls track the communication between two devices but do not detect SQL injection or other application layer details.",
+    "screenshot": null
+  },
+  {
+    "num": 35,
+    "original_status": "correct",
+    "original_user_answer": "B. Ephemeral keys",
+    "domain": "3. Security Architecture",
+    "lesson": "Network Security \u2014 Designing Secure Networks",
+    "objectives": [
+      "3. Security Architecture \u2014 3.2. Given a scenario, apply security principles to secure enterprise infrastructure."
+    ],
+    "question": "In some encryption algorithms, an initial connection is set up using an asymmetric key pair. Immediately upon the establishment of that session, the two parties create a new symmetric key that is used for the remainder of the connection. What term best describes this type of symmetric key?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "One-time keys"
+      },
+      {
+        "letter": "B",
+        "text": "Ephemeral keys"
+      },
+      {
+        "letter": "C",
+        "text": "Private keys"
+      },
+      {
+        "letter": "D",
+        "text": "Public keys"
+      }
+    ],
+    "correct_answer": "B. Ephemeral keys",
+    "explanation": "Answer B is correct. Ephemeral or short-lived keys are used with the key establishment. Public and private keys are part of that exchange. A one-time key is not an encryption term, but one-time pads are cryptographic ciphers that are used once and then discarded.",
+    "screenshot": null
+  },
+  {
+    "num": 36,
+    "original_status": "missed",
+    "original_user_answer": "B. PII",
+    "domain": "5. Security Program Management and Oversight",
+    "lesson": "Risk Management and Privacy \u2014 Privacy",
+    "objectives": [
+      "5. Security Program Management and Oversight \u2014 5.4. Summarize elements of effective security compliance."
+    ],
+    "question": "Which one of the following categories **best** describes information protected by HIPAA?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "PCI"
+      },
+      {
+        "letter": "B",
+        "text": "PII"
+      },
+      {
+        "letter": "C",
+        "text": "PHI"
+      },
+      {
+        "letter": "D",
+        "text": "SPI"
+      }
+    ],
+    "correct_answer": "C. PHI",
+    "explanation": "Answer C is correct. The Health Insurance Portability and Accountability Act (HIPAA) mandates the safeguarding of protected health information (PHI). Sensitive personal information (SPI) and personally identifiable information (PII) may fall under HIPAA but do not necessarily do so. Payment card information (PCI) is covered by PCI DSS.",
+    "screenshot": null
+  },
+  {
+    "num": 37,
+    "original_status": "missed",
+    "original_user_answer": "C. XSRF",
+    "domain": "2. Threats, Vulnerabilities, and Mitigations",
+    "lesson": "Application Security \u2014 Secure Coding Practices",
+    "objectives": [
+      "2. Threats, Vulnerabilities, and Mitigations \u2014 2.3. Explain various types of vulnerabilities."
+    ],
+    "question": "Which one of the following attacks is an example of race condition exploitation?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "SSRF"
+      },
+      {
+        "letter": "B",
+        "text": "XSS"
+      },
+      {
+        "letter": "C",
+        "text": "XSRF"
+      },
+      {
+        "letter": "D",
+        "text": "TOCTOU"
+      }
+    ],
+    "correct_answer": "D. TOCTOU",
+    "explanation": "Answer D is correct. The time-of-check-to-time-of-use (TOCTOU or TOC/TOU) issue is a race condition that occurs when a program checks access permissions too far in advance of a resource request. An example of a cross-site request forgery (XSRF) is when you have multiple tabs open on your browser, and you are logged into your bank portal. An XSRF attack might use your present login status to send a command to transfer money out of your account. An example of a server-side request forgery (SSRF) is when an attack is made on the internal network of an organization through a web browser. An example of a cross-site scripting (XSS) attack would be having an attacker\u2019s code executed when you are visiting a website.",
+    "screenshot": null
+  },
+  {
+    "num": 38,
+    "original_status": "correct",
+    "original_user_answer": "A. DNS poisoning",
+    "domain": "2. Threats, Vulnerabilities, and Mitigations",
+    "lesson": "Network Security \u2014 Network Attacks",
+    "objectives": [
+      "2. Threats, Vulnerabilities, and Mitigations \u2014 2.4. Given a scenario, analyze indicators of malicious activity."
+    ],
+    "question": "Lucas wants to make users in his organization visit a different site than they intend to. To accomplish this, he falsifies DNS information in the local DNS server\u2019s cache, causing systems that use that DNS server to get incorrect information. What term describes this attack?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "DNS poisoning"
+      },
+      {
+        "letter": "B",
+        "text": "Name overload"
+      },
+      {
+        "letter": "C",
+        "text": "ARP spoofing"
+      },
+      {
+        "letter": "D",
+        "text": "DNS phishing"
+      }
+    ],
+    "correct_answer": "A. DNS poisoning",
+    "explanation": "Answer A is correct. DNS poisoning attacks focus on falsifying DNS information that is then provided as the correct response to systems that rely on the poisoned DNS server. Since this information may be spread to other DNS servers that rely on the poisoned server, it can have a broad impact depending on the server that is poisoned. ARP spoofing involves responding to ARP requests with incorrect information, in essence, claiming to be a different system based on the hardware address of the spoofed system or device. DNS phishing and name overload are not common technical or security terms.",
+    "screenshot": null
+  },
+  {
+    "num": 39,
+    "original_status": "correct",
+    "original_user_answer": "C. False acceptance",
+    "domain": "4. Security Operations",
+    "lesson": "Identity and Access Management \u2014 Authentication Methods",
+    "objectives": [
+      "4. Security Operations \u2014 4.6. Given a scenario, implement and maintain identity and access management."
+    ],
+    "question": "The biometric authentication system that Monica has deployed has been allowing users to authenticate whose fingerprints do not match the users who they are authenticating as. What type of error is this called in biometric systems?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "CER"
+      },
+      {
+        "letter": "B",
+        "text": "False rejection"
+      },
+      {
+        "letter": "C",
+        "text": "False acceptance"
+      },
+      {
+        "letter": "D",
+        "text": "The efficacy rate"
+      }
+    ],
+    "correct_answer": "C. False acceptance",
+    "explanation": "Answer C is correct. This type of problem is an issue with false acceptance and can be a major issue for biometric systems. Monica needs to tune the system to reduce the false acceptance rates while minimizing false rejection rates. The crossover error rate (CER) is the point at which the false acceptance rate (FAR) and false rejection rate (FRR) cross over. Efficacy rate simply means how effective something is at performing its desired function.",
+    "screenshot": null
+  },
+  {
+    "num": 40,
+    "original_status": "correct",
+    "original_user_answer": "D. Something you know and something you are",
+    "domain": "4. Security Operations",
+    "lesson": "Identity and Access Management \u2014 Authentication Methods",
+    "objectives": [
+      "4. Security Operations \u2014 4.6. Given a scenario, implement and maintain identity and access management."
+    ],
+    "question": "Devon is implementing multifactor authentication and wants to ensure that he is using different factors. The authentication system he is setting up requires a PIN and a biometric factor. What types of factors are these?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "They are both the same factor and cannot be used for multifactor authentication."
+      },
+      {
+        "letter": "B",
+        "text": "Something you know and something you have"
+      },
+      {
+        "letter": "C",
+        "text": "Something you have and something you are"
+      },
+      {
+        "letter": "D",
+        "text": "Something you know and something you are"
+      }
+    ],
+    "correct_answer": "D. Something you know and something you are",
+    "explanation": "Answer D is correct. A PIN is something you know, and a biometric factor is something you are. Devon is correctly using two different types of factors for his authentication scheme. If he was using a PIN and a password, he would be using two of the same type of factor, reducing the overall security of his environment.",
+    "screenshot": null
+  },
+  {
+    "num": 41,
+    "original_status": "correct",
+    "original_user_answer": "D. Use GPOs to enforce these measures.",
+    "domain": "4. Security Operations",
+    "lesson": "Endpoint Security \u2014 Operating System Hardening",
+    "objectives": [
+      "4. Security Operations \u2014 4.5. Given a scenario, modify enterprise capabilities to enhance security."
+    ],
+    "question": "Riley is a system administrator tasked with enhancing the security of a small business network consisting of Windows systems. To accomplish this, Riley wants to enforce certain security measures, such as minimum password lengths and disabling the storage of passwords using reversible encryption. Which of the following approaches would best achieve Riley\u2019s goal?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Enforce these measures using antivirus software."
+      },
+      {
+        "letter": "B",
+        "text": "Use SELinux to enforce these measures on all systems."
+      },
+      {
+        "letter": "C",
+        "text": "Enforce these measures through firewalls and routers."
+      },
+      {
+        "letter": "D",
+        "text": "Use GPOs to enforce these measures."
+      }
+    ],
+    "correct_answer": "D. Use GPOs to enforce these measures.",
+    "explanation": "Answer D is correct. Riley should use Group Policy Objects (GPOs) to enforce these measures. GPOs are an effective method for controlling settings on Windows systems, such as disabling guest accounts, setting minimum password lengths, and restricting software installations. This can be applied both locally or via Active Directory, facilitating the large-scale managed deployments of GPOs. While antivirus software, firewalls and routers, and SELinux can contribute to the security of the network, they don\u2019t directly offer the ability to enforce the specific settings that Riley is interested in. Moreover, SELinux is a Linux-specific solution and would not apply to the Windows systems on this network. Therefore, using GPOs provides the most comprehensive and effective approach to achieving Riley\u2019s goal.",
+    "screenshot": null
+  },
+  {
+    "num": 42,
+    "original_status": "correct",
+    "original_user_answer": "A. PCI DSS",
+    "domain": "5. Security Program Management and Oversight",
+    "lesson": "Security Governance and Compliance \u2014 Complying with Laws and Regulations",
+    "objectives": [
+      "5. Security Program Management and Oversight \u2014 5.4. Summarize elements of effective security compliance."
+    ],
+    "question": "Carlos is the Chief Information Security Officer (CISO) at a major online retail platform operating in the United States. The platform processes a significant amount of credit card transactions daily. Carlos is aware of the company\u2019s obligation to meet certain regulatory standards and also the severe consequences of noncompliance. He seeks to ensure that the company\u2019s practices for storing, processing, and transmitting credit card information adhere to a particular standard. Which of the following regulations is Carlos most concerned about?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "PCI DSS"
+      },
+      {
+        "letter": "B",
+        "text": "GDPR"
+      },
+      {
+        "letter": "C",
+        "text": "HIPAA"
+      },
+      {
+        "letter": "D",
+        "text": "SOX"
+      }
+    ],
+    "correct_answer": "A. PCI DSS",
+    "explanation": "Answer A is correct. Carlos should primarily focus on the Payment Card Industry Data Security Standard (PCI DSS), which provides detailed rules about the storage, processing, and transmission of credit card information. In contrast, HIPAA applies to health-care providers, insurers, and information clearinghouses, not retail platforms. The Sarbanes\u2013Oxley (SOX) Act focuses on the financial records of publicly traded companies. While the General Data Protection Regulation (GDPR) is essential for any organization processing the data of European Union (EU) residents, it is not specific to credit card data. Hence, while Carlos should be aware of all relevant regulations, PCI DSS is the most directly applicable to the company\u2019s credit card transactions.",
+    "screenshot": null
+  },
+  {
+    "num": 43,
+    "original_status": "missed",
+    "original_user_answer": "C. Support for dictionary attacks",
+    "domain": "4. Security Operations",
+    "lesson": "Wireless and Mobile Security \u2014 Building Secure Wireless Networks",
+    "objectives": [
+      "4. Security Operations \u2014 4.1. Given a scenario, apply common security techniques to computing resources."
+    ],
+    "question": "What significant improvement in Personal mode wireless was included in WPA3?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Removed support for AES encryption"
+      },
+      {
+        "letter": "B",
+        "text": "Added WPS3"
+      },
+      {
+        "letter": "C",
+        "text": "Support for dictionary attacks"
+      },
+      {
+        "letter": "D",
+        "text": "Simultaneous authentication of equals"
+      }
+    ],
+    "correct_answer": "D. Simultaneous authentication of equals",
+    "explanation": "Answer D is correct. Simultaneous authentication of equals (SAE) is a major addition to WPA3\u2019s Personal mode, and it actually helps prevent dictionary attacks. AES encryption remains in use, but Wi-Fi Protected Setup (WPS) is being removed.",
+    "screenshot": null
+  },
+  {
+    "num": 44,
+    "original_status": "correct",
+    "original_user_answer": "B. Rules of engagement",
+    "domain": "5. Security Program Management and Oversight",
+    "lesson": "Security Assessment and Testing \u2014 Penetration Testing",
+    "objectives": [
+      "5. Security Program Management and Oversight \u2014 5.3. Explain the processes associated with third-party risk assessment and management."
+    ],
+    "question": "Maya is conducting a penetration test and is considering attacking systems belonging to a subsidiary of the target organization in an attempt to gain access. She is unsure whether this is permitted. What document should she consult to determine if this is acceptable activity?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Lessons learned report"
+      },
+      {
+        "letter": "B",
+        "text": "Rules of engagement"
+      },
+      {
+        "letter": "C",
+        "text": "Contract"
+      },
+      {
+        "letter": "D",
+        "text": "Statement of work"
+      }
+    ],
+    "correct_answer": "B. Rules of engagement",
+    "explanation": "Answer B is correct. The rules of engagement provide technical details about the parameters of the test. This level of detail would not normally be found in a contract or statement of work. The lessons learned report is not produced until after the test.",
+    "screenshot": null
+  },
+  {
+    "num": 45,
+    "original_status": "correct",
+    "original_user_answer": "A. A honeynet",
+    "domain": "1. General Security Concepts",
+    "lesson": "Network Security \u2014 Designing Secure Networks",
+    "objectives": [
+      "1. General Security Concepts \u2014 1.2. Summarize fundamental security concepts."
+    ],
+    "question": "Audrey has configured an unused network segment at her company to appear to be vulnerable and has added instrumentation and data-gathering capabilities so that she can observe and analyze what attackers do while attempting to exploit that network. What type of environment has she set up?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "A honeynet"
+      },
+      {
+        "letter": "B",
+        "text": "A black hole"
+      },
+      {
+        "letter": "C",
+        "text": "A honeypot"
+      },
+      {
+        "letter": "D",
+        "text": "A tarpit"
+      }
+    ],
+    "correct_answer": "A. A honeynet",
+    "explanation": "Answer A is correct. A honeynet is a network that is built to have intentional vulnerabilities that will attract attackers whose actions can then be recorded and studied. A honeypot is a system or device configured in a similar way. A black hole is a network location where traffic is sent that will not be further forwarded. A tarpit is a system configured to slow down attackers.",
+    "screenshot": null
+  },
+  {
+    "num": 46,
+    "original_status": "correct",
+    "original_user_answer": "D. Urgency",
+    "domain": "2. Threats, Vulnerabilities, and Mitigations",
+    "lesson": "Social Engineering and Password Attacks \u2014 Social Engineering and Human Vectors",
+    "objectives": [
+      "2. Threats, Vulnerabilities, and Mitigations \u2014 2.2. Explain common threat vectors and attack surfaces."
+    ],
+    "question": "Nathan is conducting a penetration test and wants to social-engineer a staff member at his target organization to let him gain access to a building. He explains that he is there at the request of a senior manager and that he is late for a meeting with that manager, who is relying on him to be there. What social engineering principle is he using?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Intimidation"
+      },
+      {
+        "letter": "B",
+        "text": "Authority"
+      },
+      {
+        "letter": "C",
+        "text": "Trust"
+      },
+      {
+        "letter": "D",
+        "text": "Urgency"
+      }
+    ],
+    "correct_answer": "D. Urgency",
+    "explanation": "Answer D is correct. Nathan is using urgency. If he has expressed the fact that the person could lose their job if they didn\u2019t let him in, he might intimidate them. If he had told them that he was an inspector or enforcement officer, he would have been using perceived authority. Finally, if he exploited their willingness to trust him, he would have used that trust as the foundation of his social engineering attack.",
+    "screenshot": null
+  },
+  {
+    "num": 47,
+    "original_status": "correct",
+    "original_user_answer": "B. Restricting redirects to her domain",
+    "domain": "2. Threats, Vulnerabilities, and Mitigations",
+    "lesson": "Application Security \u2014 Exploiting Authentication Vulnerabilities",
+    "objectives": [
+      "2. Threats, Vulnerabilities, and Mitigations \u2014 2.4. Given a scenario, analyze indicators of malicious activity."
+    ],
+    "question": "Brooke is concerned that a web application in her organization supports unvalidated redirects. Which one of the following approaches would minimize the risk of this attack?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Encrypting session cookies"
+      },
+      {
+        "letter": "B",
+        "text": "Restricting redirects to her domain"
+      },
+      {
+        "letter": "C",
+        "text": "Implementing multifactor authentication"
+      },
+      {
+        "letter": "D",
+        "text": "Requiring HTTPS"
+      }
+    ],
+    "correct_answer": "B. Restricting redirects to her domain",
+    "explanation": "Answer B is correct. Unvalidated redirects instruct a web application to direct users to an arbitrary site at the conclusion of their transaction. This approach is quite dangerous because it allows an attacker to send users to a malicious site through a legitimate site that they trust. Brooke should restrict redirects so that they only occur within her trusted domain(s).",
+    "screenshot": null
+  },
+  {
+    "num": 48,
+    "original_status": "missed",
+    "original_user_answer": "C. Security zones",
+    "domain": "1. General Security Concepts",
+    "lesson": "Network Security \u2014 Designing Secure Networks",
+    "objectives": [
+      "1. General Security Concepts \u2014 1.2. Summarize fundamental security concepts."
+    ],
+    "question": "The network that Jordan is connecting to requires each device to protect itself from potential threats both from outside the local security zone and from systems that share the same network zone with it. What security design concept requires this type of configuration?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Screened subnet"
+      },
+      {
+        "letter": "B",
+        "text": "Security tagging"
+      },
+      {
+        "letter": "C",
+        "text": "Security zones"
+      },
+      {
+        "letter": "D",
+        "text": "Zero trust"
+      }
+    ],
+    "correct_answer": "D. Zero trust",
+    "explanation": "Answer D is correct. A zero trust network does not trust systems or individuals, even if they are already inside the network\u2019s security perimeter. This means that each device or system must be secure and defended, rather than creating a harder outside security shell at security boundaries like many traditional networks did. Security zones are a high-level concept based on the level of security for a network segment or other logical division. Screened subnets, also called DMZs, are used to allow access from public or lower-security zones to resources such as web servers. Security tagging is not a specific technical term.",
+    "screenshot": null
+  },
+  {
+    "num": 49,
+    "original_status": "correct",
+    "original_user_answer": "B. Dashboard reporting",
+    "domain": "5. Security Program Management and Oversight",
+    "lesson": "Risk Management and Privacy \u2014 Risk Tracking",
+    "objectives": [
+      "5. Security Program Management and Oversight \u2014 5.2. Explain elements of the risk management process."
+    ],
+    "question": "What of the following would best allow you to quickly summarize key risk indicators in real time for management using graphs and charts?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Risk trend analysis"
+      },
+      {
+        "letter": "B",
+        "text": "Dashboard reporting"
+      },
+      {
+        "letter": "C",
+        "text": "Regular updates"
+      },
+      {
+        "letter": "D",
+        "text": "Risk event reports"
+      }
+    ],
+    "correct_answer": "B. Dashboard reporting",
+    "explanation": "Answer B is correct. Dashboard reporting utilizes visual aids like graphs and charts to summarize risk data, usually in real time. This allows for a quick understanding and monitoring of key risk indicators. Regular updates are routine reports that provide stakeholders with the status of risks, the effectiveness of controls, and any recent changes or developments. Risk trend analysis reporting involves analyzing historical data to identify patterns or trends in the risks faced by the organization. Risk event reports focus on documenting specific risk events, such as security breaches or incidents, their impacts, and the responses taken.",
+    "screenshot": null
+  },
+  {
+    "num": 50,
+    "original_status": "correct",
+    "original_user_answer": "A. OSINT",
+    "domain": "4. Security Operations",
+    "lesson": "Security Assessment and Testing \u2014 Penetration Testing",
+    "objectives": [
+      "4. Security Operations \u2014 4.3. Explain various activities associated with vulnerability management."
+    ],
+    "question": "Which one of the following reconnaissance techniques allows an attacker to gather information with the least likelihood of the target learning of the attack?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "OSINT"
+      },
+      {
+        "letter": "B",
+        "text": "Vulnerability scan"
+      },
+      {
+        "letter": "C",
+        "text": "SSH scan"
+      },
+      {
+        "letter": "D",
+        "text": "Ping sweep"
+      }
+    ],
+    "correct_answer": "A. OSINT",
+    "explanation": "Answer A is correct. Open source intelligence (OSINT) uses research techniques that mine publicly available information about the subject. OSINT would not trigger any alerts in the subject\u2019s security systems. The other active reconnaissance techniques listed here all involve interactions with target systems that would leave log entries and other traces of the attacker\u2019s actions.",
+    "screenshot": null
+  },
+  {
+    "num": 51,
+    "original_status": "correct",
+    "original_user_answer": "B. Destroy the encryption key for the drive and then use the SATA secure Erase command.",
+    "domain": "4. Security Operations",
+    "lesson": "Endpoint Security \u2014 Asset Management",
+    "objectives": [
+      "4. Security Operations \u2014 4.2. Explain the security implications of proper hardware, software, and data asset management."
+    ],
+    "question": "Malcolm needs to sanitize an SSD that uses full-disk encryption and that has been encrypted for its full-service life with the company he works for. What is the most effective means of making the data on the SSD no longer retrievable?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Completely overwrite the drive with binary 0s."
+      },
+      {
+        "letter": "B",
+        "text": "Destroy the encryption key for the drive and then use the SATA secure Erase command."
+      },
+      {
+        "letter": "C",
+        "text": "Completely overwrite the drive with random patterns of binary 1s and 0s."
+      },
+      {
+        "letter": "D",
+        "text": "Reformat the drive using a full format."
+      }
+    ],
+    "correct_answer": "B. Destroy the encryption key for the drive and then use the SATA secure Erase command.",
+    "explanation": "Answer B is correct. Malcolm can simply destroy all copies of the encryption key for the drive to make the data very difficult to access. Using the built-in secure Erase command will ensure that the data is no longer recoverable under any normal circumstances. Overwriting SSDs and other flash media that are overprovisioned with additional space for wear leveling purposes are likely to miss remnant data in spare or replaced space. Formatting a drive simply removes the file indices and does not remove the data.",
+    "screenshot": null
+  },
+  {
+    "num": 52,
+    "original_status": "missed",
+    "original_user_answer": "B. All of these",
+    "domain": "1. General Security Concepts",
+    "lesson": "Endpoint Security \u2014 Protecting Endpoints",
+    "objectives": [
+      "1. General Security Concepts \u2014 1.4. Explain the importance of using appropriate cryptographic solutions."
+    ],
+    "question": "Ethan has configured UEFI boot attestation on the servers for which he is responsible. What occurs during boot attestation?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Each boot component is checked against a list of signed and known software before it is loaded."
+      },
+      {
+        "letter": "B",
+        "text": "All of these"
+      },
+      {
+        "letter": "C",
+        "text": "The system attests to a verification platform about the trustworthiness of the software it is running after it completes the boot process."
+      },
+      {
+        "letter": "D",
+        "text": "The system builds a chain of trust from component to component as it loads during boot."
+      }
+    ],
+    "correct_answer": "C. The system attests to a verification platform about the trustworthiness of the software it is running after it completes the boot process.",
+    "explanation": "Answer C is correct. Boot attestation provides information about the software that it booted with to an attestation verification platform or system after boot, unlike secure boot, which uses a chained verification process to ensure that each component is signed and acceptable before it is loaded.",
+    "screenshot": null
+  },
+  {
+    "num": 53,
+    "original_status": "correct",
+    "original_user_answer": "B. TOTP",
+    "domain": "4. Security Operations",
+    "lesson": "Identity and Access Management \u2014 Authentication Methods",
+    "objectives": [
+      "4. Security Operations \u2014 4.6. Given a scenario, implement and maintain identity and access management."
+    ],
+    "question": "The authentication token that Naomi uses generates codes based on an algorithm that relies on the current time. What type of token does Naomi have?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Time offset"
+      },
+      {
+        "letter": "B",
+        "text": "TOTP"
+      },
+      {
+        "letter": "C",
+        "text": "Timestamp"
+      },
+      {
+        "letter": "D",
+        "text": "HOTP"
+      }
+    ],
+    "correct_answer": "B. TOTP",
+    "explanation": "Answer B is correct. Naomi has a time-based OTP (TOTP) token. HMAC-based one-time password (HOTP) tokens use a mathematical function that increments based on an event, such as the click of a button. Timestamp and time offset are used for forensic and log analysis but are not types of tokens.",
+    "screenshot": null
+  },
+  {
+    "num": 54,
+    "original_status": "missed",
+    "original_user_answer": "A. Design a remediation plan.",
+    "domain": "5. Security Program Management and Oversight",
+    "lesson": "Risk Management and Privacy \u2014 Managing Risk",
+    "objectives": [
+      "5. Security Program Management and Oversight \u2014 5.2. Explain elements of the risk management process."
+    ],
+    "question": "Camille recently completed a risk management review and identified that the organization is susceptible to an on-path attack. After a review with her manager, they jointly decided that accepting the risk was the most appropriate strategy. What should Camille do next?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Design a remediation plan."
+      },
+      {
+        "letter": "B",
+        "text": "Repeat the business impact assessment."
+      },
+      {
+        "letter": "C",
+        "text": "Document the decision."
+      },
+      {
+        "letter": "D",
+        "text": "Implement additional security controls."
+      }
+    ],
+    "correct_answer": "C. Document the decision.",
+    "explanation": "Answer C is correct. After accepting a risk, the organization takes no action other than to document the risk as accepted. Implementing additional security controls or designing a remediation plan would not be risk acceptance but would instead fit into the category of risk mitigation. There is no need to repeat the business impact assessment.",
+    "screenshot": null
+  },
+  {
+    "num": 55,
+    "original_status": "missed",
+    "original_user_answer": "C. ISO 27001",
+    "domain": "5. Security Program Management and Oversight",
+    "lesson": "Security Governance and Compliance \u2014 Adopting Standard Frameworks",
+    "objectives": [
+      "5. Security Program Management and Oversight \u2014 5.1. Summarize elements of effective security governance."
+    ],
+    "question": "What ISO standard provides guidance on risk management practices?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "ISO 27701"
+      },
+      {
+        "letter": "B",
+        "text": "ISO 27002"
+      },
+      {
+        "letter": "C",
+        "text": "ISO 27001"
+      },
+      {
+        "letter": "D",
+        "text": "ISO 31000"
+      }
+    ],
+    "correct_answer": "D. ISO 31000",
+    "explanation": "Answer D is correct. The International Organization for Standardization (ISO) publishes ISO 31000, covering risk management. ISO 27001 and 27002 cover cybersecurity and ISO 27701 covers privacy controls.",
+    "screenshot": null
+  },
+  {
+    "num": 56,
+    "original_status": "missed",
+    "original_user_answer": "A. PDUs",
+    "domain": "3. Security Architecture",
+    "lesson": "Resilience and Physical Security \u2014 Resilience and Recovery in Security Architectures",
+    "objectives": [
+      "3. Security Architecture \u2014 3.4. Explain the importance of resilience and recovery in security architecture."
+    ],
+    "question": "Simone is concerned about under voltage events and short power outages for her systems in a datacenter. What type of power protection should she put in place to help keep her systems online?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "PDUs"
+      },
+      {
+        "letter": "B",
+        "text": "A UPS"
+      },
+      {
+        "letter": "C",
+        "text": "A generator"
+      },
+      {
+        "letter": "D",
+        "text": "Dual-power supplies"
+      }
+    ],
+    "correct_answer": "B. A UPS",
+    "explanation": "Answer B is correct. A UPS (uninterruptible power supply) relies on batteries or other stored power to keep systems online during short power outages, and it can also provide stable power during power sags and under voltage events. A generator is needed for longer outages because most UPS systems are intended to stay online for only a few minutes. Dual-power supplies are used to ensure that a single power supply failing or a single power source failing does not take down a server. A power distribution unit (PDU) is used to deliver power to devices. Dual-power supplies are used to ensure that a single power supply failing or a single power source failing does not take down a server.",
+    "screenshot": null
+  },
+  {
+    "num": 57,
+    "original_status": "correct",
+    "original_user_answer": "D. Type II",
+    "domain": "2. Threats, Vulnerabilities, and Mitigations",
+    "lesson": "Cloud and Virtualization Security \u2014 Virtualization",
+    "objectives": [
+      "2. Threats, Vulnerabilities, and Mitigations \u2014 2.3. Explain various types of vulnerabilities."
+    ],
+    "question": "What type of hypervisor requires that the platform operator routinely patch the host operating system?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Type III"
+      },
+      {
+        "letter": "B",
+        "text": "Type IV"
+      },
+      {
+        "letter": "C",
+        "text": "Type I"
+      },
+      {
+        "letter": "D",
+        "text": "Type II"
+      }
+    ],
+    "correct_answer": "D. Type II",
+    "explanation": "Answer D is correct. A Type II hypervisor is the only type of hypervisor that uses a host operating system. A Type I hypervisor, or bare-metal hypervisor, runs directly on top of the physical hardware. Type III and IV hypervisors do not exist.",
+    "screenshot": null
+  },
+  {
+    "num": 58,
+    "original_status": "missed",
+    "original_user_answer": "D. TTP",
+    "domain": "4. Security Operations",
+    "lesson": "Cybersecurity Threat Landscape \u2014 Threat Data and Intelligence",
+    "objectives": [
+      "4. Security Operations \u2014 4.3. Explain various activities associated with vulnerability management."
+    ],
+    "question": "Which one of the following protocols allows the exchange of threat information over HTTPS connections?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "STIX"
+      },
+      {
+        "letter": "B",
+        "text": "OpenIOC"
+      },
+      {
+        "letter": "C",
+        "text": "TAXII"
+      },
+      {
+        "letter": "D",
+        "text": "TTP"
+      }
+    ],
+    "correct_answer": "C. TAXII",
+    "explanation": "Answer C is correct. Trusted Automated Exchange of Indicator Information (TAXII) is intended to allow cyberthreat information to be communicated at the application layer via HTTPS. Structured Threat Information Expression (STIX) is an XML format for describing threat components. OpenIOC is an XML format for describing indicators of compromise. TTP is a generic term for adversary tactics, techniques, and procedures and is not a communication protocol or standard.",
+    "screenshot": null
+  },
+  {
+    "num": 59,
+    "original_status": "correct",
+    "original_user_answer": "A. Role-based training",
+    "domain": "5. Security Program Management and Oversight",
+    "lesson": "Security Governance and Compliance \u2014 Security Awareness and Training",
+    "objectives": [
+      "5. Security Program Management and Oversight \u2014 5.6. Given a scenario, implement security awareness practices."
+    ],
+    "question": "Andre, a customer service representative at an online retail company, is undergoing a security training program. As part of his role, he frequently communicates with customers, handling their queries and complaints. Which type of training would best equip Andre to handle social engineering and pretexting attacks that he may encounter in his work?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Role-based training"
+      },
+      {
+        "letter": "B",
+        "text": "Anomalous behavior recognition"
+      },
+      {
+        "letter": "C",
+        "text": "Hybrid/remote work environment training"
+      },
+      {
+        "letter": "D",
+        "text": "Security policy training"
+      }
+    ],
+    "correct_answer": "A. Role-based training",
+    "explanation": "Answer A is correct. The correct answer is role-based training. This approach tailors the training content to the specific job responsibilities of an individual. For a customer service representative like Andre, the focus would be on nontechnical aspects, particularly on dealing with social engineering and pretexting attacks. Anomalous behavior recognition, while important, is more focused on recognizing unexpected or risky behavior internally and is not specifically tailored to his role. Hybrid/remote work environment training and security policy training, although crucial, deal with best practices for remote work security and organizational security policies, respectively, and are not directly related to handling social engineering and pretexting attacks, which are a significant part of Andre\u2019s job responsibilities.",
+    "screenshot": null
+  },
+  {
+    "num": 60,
+    "original_status": "correct",
+    "original_user_answer": "C. Remove the FTP server.",
+    "domain": "4. Security Operations",
+    "lesson": "Security Assessment and Testing \u2014 Vulnerability Classification",
+    "objectives": [
+      "4. Security Operations \u2014 4.3. Explain various activities associated with vulnerability management."
+    ],
+    "question": "Damon discovered the vulnerability shown here when scanning a system on his network. What is the **best** action he can take to correct this vulnerability?\n\n> **Figure A (Vulnerability Scan Details):**\n> - **THREAT:** Users can access the FTP server with any random user name and password.\n> - **IMPACT:** A remote user may exploit this vulnerability to obtain sensitive information.\n> - **SOLUTION:** Restrict access to the FTP server by only granting authenticated users access.\n> - **EXPLOITABILITY:** There is no exploitability information for this vulnerability.",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Add an intrusion prevention system."
+      },
+      {
+        "letter": "B",
+        "text": "Require the use of strong passwords."
+      },
+      {
+        "letter": "C",
+        "text": "Remove the FTP server."
+      },
+      {
+        "letter": "D",
+        "text": "Add multifactor authentication to the FTP server."
+      }
+    ],
+    "correct_answer": "C. Remove the FTP server.",
+    "explanation": "Answer C is correct. The File Transfer Protocol (FTP) is an insecure protocol that should not be used today. Damon\u2019s best course of action is to remove the FTP server and replace this insecure protocol with a secure alternative, such as FTPS.",
+    "screenshot": null
+  },
+  {
+    "num": 61,
+    "original_status": "correct",
+    "original_user_answer": "B. Input allow lists",
+    "domain": "4. Security Operations",
+    "lesson": "Application Security \u2014 Application Security Controls",
+    "objectives": [
+      "4. Security Operations \u2014 4.1. Given a scenario, apply common security techniques to computing resources."
+    ],
+    "question": "Which one of the following approaches, when feasible, is the most effective way to defeat injection attacks?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Input block lists"
+      },
+      {
+        "letter": "B",
+        "text": "Input allow lists"
+      },
+      {
+        "letter": "C",
+        "text": "Browser-based input validation"
+      },
+      {
+        "letter": "D",
+        "text": "Signature detection"
+      }
+    ],
+    "correct_answer": "B. Input allow lists",
+    "explanation": "Answer B is correct. Input allow list approaches define the specific input type or range that users may provide. When developers can write clear business rules defining allowable user input, allow listing is definitely the most effective way to prevent injection attacks. Block lists achieve the same goal but attempt to block malicious content rather than allow approved content, so they are less effective. Browser-based input validation is not a good practice because an attacker can easily bypass that validation. Signature detection is generally not used for injection attacks but rather for antivirus software.",
+    "screenshot": null
+  },
+  {
+    "num": 62,
+    "original_status": "missed",
+    "original_user_answer": "A. PBKDF2",
+    "domain": "1. General Security Concepts",
+    "lesson": "Cryptography and the PKI \u2014 Symmetric Cryptography",
+    "objectives": [
+      "1. General Security Concepts \u2014 1.4. Explain the importance of using appropriate cryptographic solutions."
+    ],
+    "question": "Which one of the following algorithms is primarily used for the exchange of encryption keys?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "PBKDF2"
+      },
+      {
+        "letter": "B",
+        "text": "AES"
+      },
+      {
+        "letter": "C",
+        "text": "OCSP"
+      },
+      {
+        "letter": "D",
+        "text": "Diffie\u2013Hellman"
+      }
+    ],
+    "correct_answer": "D. Diffie\u2013Hellman",
+    "explanation": "Answer D is correct. Diffie\u2013Hellman is a key exchange algorithm used to create a common shared secret key. The Advanced Encryption Standard (AES) is a symmetric encryption algorithm used to protect data. Password-Based Key Derivation Function 2 (PBKDF2) is a key stretching algorithm used to create strong keys from short passwords. The Online Certificate Status Protocol (OCSP) is used to verify the validity of digital certificates.",
+    "screenshot": null
+  },
+  {
+    "num": 63,
+    "original_status": "correct",
+    "original_user_answer": "C. Data",
+    "domain": "3. Security Architecture",
+    "lesson": "Cloud and Virtualization Security \u2014 Exploring the Cloud",
+    "objectives": [
+      "3. Security Architecture \u2014 3.1. Compare and contrast security implications of different architecture models."
+    ],
+    "question": "Under the shared responsibility model, which component always remains the responsibility of the customer, regardless of the cloud service model used?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hardware"
+      },
+      {
+        "letter": "B",
+        "text": "Application"
+      },
+      {
+        "letter": "C",
+        "text": "Data"
+      },
+      {
+        "letter": "D",
+        "text": "Datacenter"
+      }
+    ],
+    "correct_answer": "C. Data",
+    "explanation": "Answer C is correct. In the shared responsibility model for cloud computing, the customer always retains either full or partial responsibility for data security. Responsibility for hardware and physical data centers is the cloud provider\u2019s responsibility under all models. Responsibility for applications is the customer\u2019s responsibility under IaaS, the provider\u2019s responsibility under SaaS, and a shared responsibility under PaaS.",
+    "screenshot": null
+  },
+  {
+    "num": 64,
+    "original_status": "missed",
+    "original_user_answer": "B. FDE",
+    "domain": "4. Security Operations",
+    "lesson": "Endpoint Security \u2014 Protecting Endpoints",
+    "objectives": [
+      "4. Security Operations \u2014 4.4. Explain security alerting and monitoring concepts and tools."
+    ],
+    "question": "Hailey\u2019s organization captures sensitive customer information. Sales representatives and others often work with that data on local workstations and laptops. After a recent inadvertent data breach where a salesperson accidentally sent a spreadsheet of customer information to another customer, the organization is seeking a technology solution that can help prevent similar problems. What should Hailey recommend?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "DLP"
+      },
+      {
+        "letter": "B",
+        "text": "FDE"
+      },
+      {
+        "letter": "C",
+        "text": "IDS"
+      },
+      {
+        "letter": "D",
+        "text": "FSB"
+      }
+    ],
+    "correct_answer": "A. DLP",
+    "explanation": "Answer A is correct. Data loss prevention (DLP) can tag sensitive data and then scan outbound communications for that data. Once tagged data or data that matches specific patterns, such as credit card numbers or Social Security numbers, is discovered, DLP can alert the user or take other action. An intrusion detection system (IDS) detects inbound traffic patterns but cannot stop an outbound email. FSB is not a security term, and full-disk encryption (FDE) can help prevent data loss if a system is lost or stolen.",
+    "screenshot": null
+  },
+  {
+    "num": 65,
+    "original_status": "correct",
+    "original_user_answer": "D. The personal information stored within the system and its likelihood to come under attack",
+    "domain": "5. Security Program Management and Oversight",
+    "lesson": "Security Assessment and Testing \u2014 Audits and Assessments",
+    "objectives": [
+      "5. Security Program Management and Oversight \u2014 5.5. Explain types and purposes of audits and assessments."
+    ],
+    "question": "Miriam is a cybersecurity manager at a major financial institution. As part of her duties, she has been tasked to plan the institution\u2019s information security program, which includes security testing, assessments, and audits. Her team is especially concerned about the security of their newly implemented online banking system. Given that Miriam\u2019s team has limited resources, she needs to prioritize which parts of the system to test first. Which of the following factors is **most** important for her to consider when scheduling security controls for review?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "The average age and background of the system\u2019s users"
+      },
+      {
+        "letter": "B",
+        "text": "The availability of advanced testing tools in the market"
+      },
+      {
+        "letter": "C",
+        "text": "The number of transactions that pass through the system daily"
+      },
+      {
+        "letter": "D",
+        "text": "The personal information stored within the system and its likelihood to come under attack"
+      }
+    ],
+    "correct_answer": "D. The personal information stored within the system and its likelihood to come under attack",
+    "explanation": "Answer D is correct. The personal information stored within the system and its likelihood to come under attack aligns with the factors that Miriam should consider when scheduling security controls for review. This includes the sensitivity of the information contained in the tested systems and applications and the risk that the system will come under attack. The availability of tools is not a deciding factor. Instead, Miriam should focus on the effectiveness of her current tools and how they fit into her testing strategy. The number of transactions that pass through the system daily is not necessarily a direct factor for scheduling security controls for review. While high-traffic systems may be more appealing targets for attackers, it\u2019s the system\u2019s overall criticality, sensitivity of data, and risk of attack that should guide decision-making. The average age and background of the system\u2019s users are not relevant to scheduling security controls for review. The demographics of users do not directly affect the vulnerability or the criticality of the system. Instead, system testing should focus on inherent system risks and vulnerabilities.",
+    "screenshot": null
+  },
+  {
+    "num": 66,
+    "original_status": "correct",
+    "original_user_answer": "B. dd",
+    "domain": "4. Security Operations",
+    "lesson": "Digital Forensics \u2014 Conducting Digital Forensics",
+    "objectives": [
+      "4. Security Operations \u2014 4.8. Explain appropriate incident response activities."
+    ],
+    "question": "Carmen needs to make a forensic copy of a Linux system. What built-in Linux command-line tool can she use for that purpose?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "grep"
+      },
+      {
+        "letter": "B",
+        "text": "dd"
+      },
+      {
+        "letter": "C",
+        "text": "md5sum"
+      },
+      {
+        "letter": "D",
+        "text": "cat"
+      }
+    ],
+    "correct_answer": "B. dd",
+    "explanation": "Answer B is correct. The Linux dd command can be used to make a complete copy of a disk or volume. Since it is built into most Linux distributions, it is a handy way to make a copy. Once she is done, Carmen should use the shasum command to hash the copy and the original to validate her copying process. None of the other commands can be used to duplicate a disk.",
+    "screenshot": null
+  },
+  {
+    "num": 67,
+    "original_status": "missed",
+    "original_user_answer": "A. UV",
+    "domain": "1. General Security Concepts",
+    "lesson": "Cryptography and the PKI \u2014 Public Key Infrastructure",
+    "objectives": [
+      "1. General Security Concepts \u2014 1.4. Explain the importance of using appropriate cryptographic solutions."
+    ],
+    "question": "Paula needs a digital certificate for a new web server that she is putting online this afternoon. If she has no prior relationship with a CA, what type of certificate can she obtain **most** quickly?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "UV"
+      },
+      {
+        "letter": "B",
+        "text": "DV"
+      },
+      {
+        "letter": "C",
+        "text": "EV"
+      },
+      {
+        "letter": "D",
+        "text": "OV"
+      }
+    ],
+    "correct_answer": "B. DV",
+    "explanation": "Answer B is correct. Domain validation (DV) certificates require only verification of domain ownership, which can normally be done through an automated process. Other types of certificates require more thorough and time-consuming verification steps.",
+    "screenshot": null
+  },
+  {
+    "num": 68,
+    "original_status": "missed",
+    "original_user_answer": "A. Storage segmentation",
+    "domain": "4. Security Operations",
+    "lesson": "Wireless and Mobile Security \u2014 Managing Secure Mobile Devices",
+    "objectives": [
+      "4. Security Operations \u2014 4.1. Given a scenario, apply common security techniques to computing resources."
+    ],
+    "question": "Evelyn is considering a BYOD device deployment and wants to enroll the devices in an MDM application. What key concern will she likely need to address with her users in the event that a device is lost and the organization wants to respond to ensure no corporate data is lost?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Storage segmentation"
+      },
+      {
+        "letter": "B",
+        "text": "Full-device encryption"
+      },
+      {
+        "letter": "C",
+        "text": "Remote wipe"
+      },
+      {
+        "letter": "D",
+        "text": "VDI"
+      }
+    ],
+    "correct_answer": "C. Remote wipe",
+    "explanation": "Answer C is correct. Users in Evelyn\u2019s organization are likely to be concerned about what would be remotely wiped in the event it was lost. If the organization\u2019s policy is to immediately fully wipe the device, and it is then recovered, their personal data may be lost. Organizational policies for BYOD devices can be complex, and many organizations choose to separate user and corporate data more completely via storage segmentation and other capabilities to avoid this scenario. Full-device encryption can help protect the data but would not typically be a concern for users\u2014most will appreciate it. Virtual desktop infrastructure (VDI) would not have a direct impact on users.",
+    "screenshot": null
+  },
+  {
+    "num": 69,
+    "original_status": "correct",
+    "original_user_answer": "B. A secure baseline",
+    "domain": "4. Security Operations",
+    "lesson": "Endpoint Security \u2014 Operating System Hardening",
+    "objectives": [
+      "4. Security Operations \u2014 4.1. Given a scenario, apply common security techniques to computing resources."
+    ],
+    "question": "Brent has documented the set of security settings and procedures used to configure systems before they are deployed in his organization. What industry term describes this sort of documentation?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "A config FAQ"
+      },
+      {
+        "letter": "B",
+        "text": "A secure baseline"
+      },
+      {
+        "letter": "C",
+        "text": "A nonrepudiation guide"
+      },
+      {
+        "letter": "D",
+        "text": "A lockdown guide"
+      }
+    ],
+    "correct_answer": "B. A secure baseline",
+    "explanation": "Answer B is correct. Secure baselines are used to document the settings and procedures used to configure systems or devices. The other answer choices are not common industry terms.",
+    "screenshot": null
+  },
+  {
+    "num": 70,
+    "original_status": "missed",
+    "original_user_answer": "A. SPF and DKIM",
+    "domain": "4. Security Operations",
+    "lesson": "Network Security \u2014 Designing Secure Networks",
+    "objectives": [
+      "4. Security Operations \u2014 4.5. Given a scenario, modify enterprise capabilities to enhance security."
+    ],
+    "question": "Kendra is a cybersecurity analyst at a growing e-commerce company. She\u2019s tasked with enhancing the company\u2019s email security measures. The management wants to ensure that email messages from their domain are verified for their authenticity and can\u2019t be tampered with and that other sites know how to handle emails from their domain. Which protocol(s) should Kendra deploy?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "SPF and DKIM"
+      },
+      {
+        "letter": "B",
+        "text": "DKIM only"
+      },
+      {
+        "letter": "C",
+        "text": "SPF only"
+      },
+      {
+        "letter": "D",
+        "text": "SPF, DKIM, and DMARC"
+      }
+    ],
+    "correct_answer": "D. SPF, DKIM, and DMARC",
+    "explanation": "Answer D is correct. SPF, DKIM, and DMARC protocols work together to secure email. SPF (Sender Protection Framework) allows domain owners to specify which mail servers can send messages from their domain, reducing email spoofing. DKIM (DomainKeys Identified Mail) uses digital signatures to verify the authenticity of email messages, making sure they haven\u2019t been tampered with. DMARC (Domain-based Message Authentication, Reporting, and Conformance) ties together SPF and DKIM and allows the domain owner to specify their usage and dictate policies for handling emails from their domain. By implementing all three, Kendra can achieve the company\u2019s email security objectives.",
+    "screenshot": null
+  },
+  {
+    "num": 71,
+    "original_status": "correct",
+    "original_user_answer": "B. SLA",
+    "domain": "5. Security Program Management and Oversight",
+    "lesson": "Security Governance and Compliance \u2014 Third-Party Risk Management",
+    "objectives": [
+      "5. Security Program Management and Oversight \u2014 5.3. Explain the processes associated with third-party risk assessment and management."
+    ],
+    "question": "Grant would like to create an agreement with a SaaS provider that specifies the amount of downtime that is acceptable. What document would typically contain this type of requirement?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "MSA"
+      },
+      {
+        "letter": "B",
+        "text": "SLA"
+      },
+      {
+        "letter": "C",
+        "text": "MOU"
+      },
+      {
+        "letter": "D",
+        "text": "BPA"
+      }
+    ],
+    "correct_answer": "B. SLA",
+    "explanation": "Answer B is correct. Service level agreements (SLAs) are written contracts that specify the conditions of service that will be provided by the vendor and the remedies available to the customer if the vendor fails to meet the SLA. SLAs commonly cover issues such as system availability, data durability, and response time.",
+    "screenshot": null
+  },
+  {
+    "num": 72,
+    "original_status": "correct",
+    "original_user_answer": "A. Nation-state",
+    "domain": "2. Threats, Vulnerabilities, and Mitigations",
+    "lesson": "Cybersecurity Threat Landscape \u2014 Exploring Cybersecurity Threats",
+    "objectives": [
+      "2. Threats, Vulnerabilities, and Mitigations \u2014 2.1. Compare and contrast common threat actors and motivations."
+    ],
+    "question": "Which one of the following threat actors is most likely to have access to a zero-day exploit?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Nation-state"
+      },
+      {
+        "letter": "B",
+        "text": "Hacktivist"
+      },
+      {
+        "letter": "C",
+        "text": "Organized crime"
+      },
+      {
+        "letter": "D",
+        "text": "Unskilled attacker"
+      }
+    ],
+    "correct_answer": "A. Nation-state",
+    "explanation": "Answer A is correct. Zero-day vulnerabilities are difficult to discover, and their use is the hallmark of sophisticated, well-resourced nation-state groups. It is far less likely that organized crime, a hacktivist, or an unskilled attacker would have access to a zero-day vulnerability.",
+    "screenshot": null
+  },
+  {
+    "num": 73,
+    "original_status": "correct",
+    "original_user_answer": "A. Blockchain",
+    "domain": "1. General Security Concepts",
+    "lesson": "Cryptography and the PKI \u2014 Emerging Issues in Cryptography",
+    "objectives": [
+      "1. General Security Concepts \u2014 1.4. Explain the importance of using appropriate cryptographic solutions."
+    ],
+    "question": "What emerging cryptographic technology is commonly used to create a distributed and immutable public ledger?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Blockchain"
+      },
+      {
+        "letter": "B",
+        "text": "Quantum computing"
+      },
+      {
+        "letter": "C",
+        "text": "Perfect forward secrecy"
+      },
+      {
+        "letter": "D",
+        "text": "Homomorphic encryption"
+      }
+    ],
+    "correct_answer": "A. Blockchain",
+    "explanation": "Answer A is correct. The blockchain is, in its simplest description, a distributed and immutable public ledger. This means that it can store records in a way that distributes those records among many different systems located around the world and does so in a manner that prevents anyone from tampering with those records. The blockchain creates a data store that nobody can tamper with or destroy.",
+    "screenshot": null
+  },
+  {
+    "num": 74,
+    "original_status": "correct",
+    "original_user_answer": "A. Data classification allows organizations to specify the necessary security controls to protect information based on its sensitivity, impacting the measures used to prevent unauthorized access.",
+    "domain": "3. Security Architecture",
+    "lesson": "Risk Management and Privacy \u2014 Privacy",
+    "objectives": [
+      "3. Security Architecture \u2014 3.3. Compare and contrast concepts and strategies to protect data."
+    ],
+    "question": "Which of the following **best** describes why businesses classify their data and the implications for security controls?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Data classification allows organizations to specify the necessary security controls to protect information based on its sensitivity, impacting the measures used to prevent unauthorized access."
+      },
+      {
+        "letter": "B",
+        "text": "Data classification programs are solely used by government agencies to classify national security information, not utilized by businesses."
+      },
+      {
+        "letter": "C",
+        "text": "Data classification primarily exists for businesses to categorize their marketing strategies."
+      },
+      {
+        "letter": "D",
+        "text": "Data classification is an outdated system and no longer plays a role in modern data protection efforts."
+      }
+    ],
+    "correct_answer": "A. Data classification allows organizations to specify the necessary security controls to protect information based on its sensitivity, impacting the measures used to prevent unauthorized access.",
+    "explanation": "Answer A is correct. Organizations use data classification to categorize information based on its sensitivity, which directly informs the necessary security controls for protecting that information from unauthorized access. This process allows a systematic approach to protecting the most crucial data and minimizing potential damage from data breaches. Conversely, data classification isn\u2019t a practice exclusive to business marketing strategies or to the U.S. government\u2019s national security information, as it\u2019s widely utilized across various sectors for diverse types of data. Moreover, far from being outdated, data classification remains a pivotal component of modern data protection strategies, continually evolving to meet the challenges posed by increasing amounts of data and advancing cyber threats.",
+    "screenshot": null
+  },
+  {
+    "num": 75,
+    "original_status": "correct",
+    "original_user_answer": "C. RAID 5",
+    "domain": "3. Security Architecture",
+    "lesson": "Resilience and Physical Security \u2014 Resilience and Recovery in Security Architectures",
+    "objectives": [
+      "3. Security Architecture \u2014 3.4. Explain the importance of resilience and recovery in security architecture."
+    ],
+    "question": "Oliver is a system administrator for a technology firm. His organization has high data modification and transaction rates. They need a RAID solution that offers high read speeds, has a fault tolerance for at least one disk failure, and does not require double the storage. Which RAID level should Oliver choose for his organization?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "RAID 0"
+      },
+      {
+        "letter": "B",
+        "text": "RAID 10"
+      },
+      {
+        "letter": "C",
+        "text": "RAID 5"
+      },
+      {
+        "letter": "D",
+        "text": "RAID 1"
+      }
+    ],
+    "correct_answer": "C. RAID 5",
+    "explanation": "Answer C is correct. Oliver should choose RAID 5. This RAID level stripes data across drives, with one drive used for parity (checksum) of the data. It offers high read speeds and can sustain a single drive failure without losing data, which aligns with the requirements of Oliver\u2019s organization. It does not require double the storage, unlike RAID 1, which is a significant advantage in a high data transaction environment. RAID 0, while providing better I/O performance, is not fault-tolerant\u2014all data is lost if a drive fails; hence, it is not suitable for Oliver\u2019s requirements. RAID 10 is similar to RAID 5 but adds additional performance benefits. However, it does require double the storage of a non-RAID solution because it uses mirroring. Therefore, it does not meet Oliver\u2019s requirements.",
+    "screenshot": null
+  },
+  {
+    "num": 76,
+    "original_status": "correct",
+    "original_user_answer": "B. Availability",
+    "domain": "1. General Security Concepts",
+    "lesson": "Today's Security Professional \u2014 Cybersecurity Objectives",
+    "objectives": [
+      "1. General Security Concepts \u2014 1.2. Summarize fundamental security concepts."
+    ],
+    "question": "Alan is investigating a security incident where the attackers shut down his organization\u2019s database server. They do not appear to have actually gained access to the system but shut it down using some type of remote exploit. What principle of cybersecurity was most directly violated during this incident?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Nonrepudiation"
+      },
+      {
+        "letter": "B",
+        "text": "Availability"
+      },
+      {
+        "letter": "C",
+        "text": "Confidentiality"
+      },
+      {
+        "letter": "D",
+        "text": "Integrity"
+      }
+    ],
+    "correct_answer": "B. Availability",
+    "explanation": "Answer B is correct. This is an example of an availability breach. By shutting down the database server, the attackers were able to deny authorized users access to the server. Confidentiality was not compromised as data was not accessed. And since data was not accessed, it was not changed either, keeping data integrity intact. Nonrepudiation does not play a role in this scenario since we are not concerned with proving the data source identity to a recipient.",
+    "screenshot": null
+  },
+  {
+    "num": 77,
+    "original_status": "correct",
+    "original_user_answer": "B. SOX",
+    "domain": "5. Security Program Management and Oversight",
+    "lesson": "Security Governance and Compliance \u2014 Complying with Laws and Regulations",
+    "objectives": [
+      "5. Security Program Management and Oversight \u2014 5.4. Summarize elements of effective security compliance."
+    ],
+    "question": "Fiona is an IT compliance officer at a large U.S. publicly traded tech company. Her role involves ensuring that the financial records of the company are secured with a high degree of assurance. She understands that there is a particular act that mandates such assurance for the IT systems storing and processing these records. Which of the following acts is Fiona most focused on ensuring her company complies with?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "GLBA"
+      },
+      {
+        "letter": "B",
+        "text": "SOX"
+      },
+      {
+        "letter": "C",
+        "text": "HIPAA"
+      },
+      {
+        "letter": "D",
+        "text": "FERPA"
+      }
+    ],
+    "correct_answer": "B. SOX",
+    "explanation": "Answer B is correct. Fiona\u2019s main focus in this situation is the Sarbanes\u2013Oxley Act (SOX Act), as it is specifically designed for U.S. publicly traded companies. It insists on a high level of confidence in the IT systems that manage these companies\u2019 financial records. The Family Educational Rights and Privacy Act (FERPA) applies to educational institutions in the U.S., mandating the secure handling of student records. The Gramm\u2013Leach\u2013Bliley Act (GLBA) is aimed at U.S. financial institutions, necessitating them to establish a formal security program. The Health Insurance Portability and Accountability Act (HIPAA) sets the rules for healthcare providers, insurance firms, and health information clearinghouses in the U.S., calling for adherence to security and privacy standards related to health information. While each of these regulations plays a crucial role within their specific sectors, in Fiona\u2019s role at a publicly traded tech firm, it\u2019s the SOX Act that is most pertinent.",
+    "screenshot": null
+  },
+  {
+    "num": 78,
+    "original_status": "correct",
+    "original_user_answer": "C. Nonrepudiation",
+    "domain": "1. General Security Concepts",
+    "lesson": "Today's Security Professional \u2014 Cybersecurity Objectives",
+    "objectives": [
+      "1. General Security Concepts \u2014 1.2. Summarize fundamental security concepts."
+    ],
+    "question": "Lydia is applying a digital signature to a contract so that the recipient can prove that she agreed to its terms. What goal of cryptography most directly describes Lydia\u2019s actions?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Integrity"
+      },
+      {
+        "letter": "B",
+        "text": "Confidentiality"
+      },
+      {
+        "letter": "C",
+        "text": "Nonrepudiation"
+      },
+      {
+        "letter": "D",
+        "text": "Authentication"
+      }
+    ],
+    "correct_answer": "C. Nonrepudiation",
+    "explanation": "Answer C is correct. Nonrepudiation ensures that individuals can prove to a third party that a message came from its purported sender. Although Lydia may also achieve other goals with her approach, this goal is her stated intention.",
+    "screenshot": null
+  },
+  {
+    "num": 79,
+    "original_status": "correct",
+    "original_user_answer": "D. The /etc/shadow file",
+    "domain": "2. Threats, Vulnerabilities, and Mitigations",
+    "lesson": "Application Security \u2014 Exploiting Authorization Vulnerabilities",
+    "objectives": [
+      "2. Threats, Vulnerabilities, and Mitigations \u2014 2.4. Given a scenario, analyze indicators of malicious activity."
+    ],
+    "question": "Joel wants to conduct an offline brute-force attack against a Linux system. What file should he work to obtain a copy of?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "The /etc/passwd file"
+      },
+      {
+        "letter": "B",
+        "text": "John the Ripper"
+      },
+      {
+        "letter": "C",
+        "text": "He does not need a file; he can use SSH."
+      },
+      {
+        "letter": "D",
+        "text": "The /etc/shadow file"
+      }
+    ],
+    "correct_answer": "D. The /etc/shadow file",
+    "explanation": "Answer D is correct. The /etc/shadow file contains password hashes for most modern Linux implementations, and Joel can then use a tool such as rainbow tables or John the Ripper to crack passwords. John itself is not a password file or repository, and /etc/passwd is a secure pointer to /etc/shadow and does not actually contain useful information. Finally, an offline password attack implies an activity that does not take place over the network, so SSH is not a valid answer.",
+    "screenshot": null
+  },
+  {
+    "num": 80,
+    "original_status": "correct",
+    "original_user_answer": "D. Impossible travel time",
+    "domain": "3. Security Architecture",
+    "lesson": "Wireless and Mobile Security \u2014 Building Secure Wireless Networks",
+    "objectives": [
+      "3. Security Architecture \u2014 3.3. Compare and contrast concepts and strategies to protect data."
+    ],
+    "question": "Sonia wants to protect against credential theft and knows that there are detection settings that can help prevent the abuse of stolen credentials. What detection and prevention setting relies on geolocation to protect against malicious use of stolen credentials?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Privilege escalation"
+      },
+      {
+        "letter": "B",
+        "text": "Time-of-check (TOC)/time-of-use (TOU)"
+      },
+      {
+        "letter": "C",
+        "text": "Time-based login"
+      },
+      {
+        "letter": "D",
+        "text": "Impossible travel time"
+      }
+    ],
+    "correct_answer": "D. Impossible travel time",
+    "explanation": "Answer D is correct. Risky login detection schemes look at impossible travel times between geographic locations using GeoIP capabilities. This means that they can detect that a user cannot reasonably have logged in from a site in one location and then traveled to a second location and logged in there. Although VPN usage can cause issues with this, in general, this is a useful setting to avoid the use of stolen or shared credentials. Privilege escalation attacks attempt to use the rights of more privileged accounts, such as an administrator account. Time-of-check (TOC)/time-of-use (TOU) exploits are race conditions. Login time restriction is a setting used to prohibit users from logging in outside of specific hours but does not use geographic location.",
+    "screenshot": null
+  },
+  {
+    "num": 81,
+    "original_status": "missed",
+    "original_user_answer": "B. An SSL/TLS removal script",
+    "domain": "2. Threats, Vulnerabilities, and Mitigations",
+    "lesson": "Network Security \u2014 Network Attacks",
+    "objectives": [
+      "2. Threats, Vulnerabilities, and Mitigations \u2014 2.4. Given a scenario, analyze indicators of malicious activity."
+    ],
+    "question": "Which of the following components is required for an SSL/TLS stripping attack?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "An on-path system"
+      },
+      {
+        "letter": "B",
+        "text": "An SSL/TLS removal script"
+      },
+      {
+        "letter": "C",
+        "text": "An SSL accelerator card"
+      },
+      {
+        "letter": "D",
+        "text": "A TLS accelerator card"
+      }
+    ],
+    "correct_answer": "A. An on-path system",
+    "explanation": "Answer A is correct. SSL stripping (or TLS stripping) relies on making the end user believe that they have a secure connection but instead proxies that connection via an on-path system that intercepts requests, terminates the SSL or TLS connection, and then passes those requests on to the legitimate server after either capturing or modifying the traffic.",
+    "screenshot": null
+  },
+  {
+    "num": 82,
+    "original_status": "missed",
+    "original_user_answer": "A. ISO 27001",
+    "domain": "5. Security Program Management and Oversight",
+    "lesson": "Security Assessment and Testing \u2014 Audits and Assessments",
+    "objectives": [
+      "5. Security Program Management and Oversight \u2014 5.5. Explain types and purposes of audits and assessments."
+    ],
+    "question": "Valerie is the Chief Information Security Officer (CISO) at a rapidly growing fintech startup. The company provides services to numerous other businesses, and as a result, they often receive requests from their clients to verify their security controls. To avoid the burden of multiple independent third-party audits from their various clients, Valerie is considering a common standard that could be used by auditors to assess the organization\u2019s controls. What standard should Valerie consider to alleviate this audit burden?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "ISO 27001"
+      },
+      {
+        "letter": "B",
+        "text": "ISO 27002"
+      },
+      {
+        "letter": "C",
+        "text": "SSAE 18"
+      },
+      {
+        "letter": "D",
+        "text": "COBIT"
+      }
+    ],
+    "correct_answer": "C. SSAE 18",
+    "explanation": "Answer C is correct. Valerie is looking for a solution to minimize the load of numerous third-party audits. In such a situation, SSAE 18, also referred to as service organization controls (SOC) audits, is an ideal solution as it provides a common standard for auditors assessing service organizations. It allows the organization to undertake an external assessment instead of multiple third-party assessments, sharing the resulting report with customers and potential clients. While COBIT, ISO 27001, and ISO 27002 are valuable auditing and assessment standards, they do not specifically address the issue of multiple third-party audits. COBIT is a common framework for conducting audits and assessments, ISO 27001 describes an approach for setting up an information security management system, and ISO 27002 provides more detail on the specifics of information security controls, but none of them offer a solution like SSAE 18 for service organizations facing numerous audits.",
+    "screenshot": null
+  },
+  {
+    "num": 83,
+    "original_status": "missed",
+    "original_user_answer": "C. Diana\u2019s private key",
+    "domain": "1. General Security Concepts",
+    "lesson": "Cryptography and the PKI \u2014 Modern Cryptography",
+    "objectives": [
+      "1. General Security Concepts \u2014 1.4. Explain the importance of using appropriate cryptographic solutions."
+    ],
+    "question": "Diana would like to send Martin an encrypted message using an asymmetric encryption algorithm. What key should she use to encrypt the message?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Martin\u2019s private key"
+      },
+      {
+        "letter": "B",
+        "text": "Diana\u2019s public key"
+      },
+      {
+        "letter": "C",
+        "text": "Diana\u2019s private key"
+      },
+      {
+        "letter": "D",
+        "text": "Martin\u2019s public key"
+      }
+    ],
+    "correct_answer": "D. Martin\u2019s public key",
+    "explanation": "Answer D is correct. When encrypting a message using an asymmetric encryption algorithm, the person performing the encryption does so using the recipient\u2019s public key.",
+    "screenshot": null
+  },
+  {
+    "num": 84,
+    "original_status": "correct",
+    "original_user_answer": "B. Establish backup datacenters at least 90 miles apart and in a non-hurricane-prone region.",
+    "domain": "3. Security Architecture",
+    "lesson": "Resilience and Physical Security \u2014 Resilience and Recovery in Security Architectures",
+    "objectives": [
+      "3. Security Architecture \u2014 3.4. Explain the importance of resilience and recovery in security architecture."
+    ],
+    "question": "Sharon is the cybersecurity lead for a medium-sized company located in a hurricane-prone region. She\u2019s been tasked with designing a plan to ensure the company\u2019s systems remain available and functional, even during a natural disaster. What strategy should she prioritize to maximize resilience and support continuity of operations?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Depend solely on uninterruptible power supply (UPS) systems for power-related contingencies."
+      },
+      {
+        "letter": "B",
+        "text": "Establish backup datacenters at least 90 miles apart and in a non-hurricane-prone region."
+      },
+      {
+        "letter": "C",
+        "text": "Use a highly sophisticated cryptographic solution for all systems."
+      },
+      {
+        "letter": "D",
+        "text": "Store all company data on physical servers in a highly secure location."
+      }
+    ],
+    "correct_answer": "B. Establish backup datacenters at least 90 miles apart and in a non-hurricane-prone region.",
+    "explanation": "Answer B is correct. A resilient cybersecurity strategy would emphasize multiple distributed redundancies to prevent any single point of failure. Therefore, having backup datacenters located at least 90 miles apart and in a region not prone to hurricanes helps guard against geographically based disasters. Using a single data storage location or relying on a single cryptographic solution doesn\u2019t provide this redundancy, making these strategies insufficient for maximizing resilience. Lastly, while UPS systems are essential for power continuity, they only provide backup power for short periods; thus, relying solely on them won\u2019t fully address longer-term power outages or wider network and system failures.",
+    "screenshot": null
+  },
+  {
+    "num": 85,
+    "original_status": "correct",
+    "original_user_answer": "B. Two-person integrity control",
+    "domain": "2. Threats, Vulnerabilities, and Mitigations",
+    "lesson": "Security Governance and Compliance \u2014 Personnel Management",
+    "objectives": [
+      "2. Threats, Vulnerabilities, and Mitigations \u2014 2.5. Explain the purpose of mitigation techniques used to secure the enterprise."
+    ],
+    "question": "Neil is designing an authorization scheme for his organization\u2019s deployment of a new accounting system. He is considering putting a control in place that would require that two accountants approve any payment request over $100,000. What security principle is Neil seeking to enforce?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Separation of duties"
+      },
+      {
+        "letter": "B",
+        "text": "Two-person integrity control"
+      },
+      {
+        "letter": "C",
+        "text": "Security through obscurity"
+      },
+      {
+        "letter": "D",
+        "text": "Least privilege"
+      }
+    ],
+    "correct_answer": "B. Two-person integrity control",
+    "explanation": "Answer B is correct. It is sometimes difficult to distinguish between cases of least privilege, separation of duties, and two-person integrity control. Least privilege means that an employee should have only the access rights necessary to perform their job. That is not the case in this scenario because accountants need to be able to approve payments. Separation of duties occurs when the same employee does not have permission to perform two different actions that, when combined, could undermine security. That is not the case here because both employees are performing the same action: approving the payment. Two-person integrity control occurs when two employees must jointly authorize the same action. That is the case in this scenario. Security through obscurity occurs when the security of a control depends on the secrecy of its mechanism.",
+    "screenshot": null
+  },
+  {
+    "num": 86,
+    "original_status": "missed",
+    "original_user_answer": "A. SDNS",
+    "domain": "2. Threats, Vulnerabilities, and Mitigations",
+    "lesson": "Network Security \u2014 Network Attacks",
+    "objectives": [
+      "2. Threats, Vulnerabilities, and Mitigations \u2014 2.4. Given a scenario, analyze indicators of malicious activity."
+    ],
+    "question": "Helena wants to protect against DNS cache poisoning, and she knows that digitally signing DNS replies from protected zones would be helpful as part of that effort. What can she configure to implement this capability?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "SDNS"
+      },
+      {
+        "letter": "B",
+        "text": "DNS over TLS"
+      },
+      {
+        "letter": "C",
+        "text": "DNSSEC"
+      },
+      {
+        "letter": "D",
+        "text": "DNS over IKE"
+      }
+    ],
+    "correct_answer": "C. DNSSEC",
+    "explanation": "Answer C is correct. Domain Name System Security Extensions (DNSSEC) uses digital signatures to validate information provided by a DNS server, helping to prevent issues such as DNS poisoning. None of the other answers are real DNS security solutions; although you could protect DNS queries with TLS, doing so wouldn\u2019t validate the actual DNS information as DNSSEC does.",
+    "screenshot": null
+  },
+  {
+    "num": 87,
+    "original_status": "correct",
+    "original_user_answer": "A. Privilege escalation",
+    "domain": "2. Threats, Vulnerabilities, and Mitigations",
+    "lesson": "Application Security \u2014 Exploiting Authorization Vulnerabilities",
+    "objectives": [
+      "2. Threats, Vulnerabilities, and Mitigations \u2014 2.4. Given a scenario, analyze indicators of malicious activity."
+    ],
+    "question": "Which of the following is the act of increasing the level of access that an attacker has to a system?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Privilege escalation"
+      },
+      {
+        "letter": "B",
+        "text": "Lateral movement"
+      },
+      {
+        "letter": "C",
+        "text": "Pivoting"
+      },
+      {
+        "letter": "D",
+        "text": "Persistence"
+      }
+    ],
+    "correct_answer": "A. Privilege escalation",
+    "explanation": "Answer A is correct. Privilege escalation is the act of increasing the level of access that an attacker has to a system. It is a common exploit to launch after gaining initial access to a system in an attempt to gain administrative access (otherwise known as root or superuser access).",
+    "screenshot": null
+  },
+  {
+    "num": 88,
+    "original_status": "missed",
+    "original_user_answer": "D. A root horse",
+    "domain": "2. Threats, Vulnerabilities, and Mitigations",
+    "lesson": "Malicious Code \u2014 Malware",
+    "objectives": [
+      "2. Threats, Vulnerabilities, and Mitigations \u2014 2.4. Given a scenario, analyze indicators of malicious activity."
+    ],
+    "question": "What type of Trojan is specifically designed to provide administrative control of the systems it is installed on?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "A full Trojan"
+      },
+      {
+        "letter": "B",
+        "text": "A BRT"
+      },
+      {
+        "letter": "C",
+        "text": "A RAT"
+      },
+      {
+        "letter": "D",
+        "text": "A root horse"
+      }
+    ],
+    "correct_answer": "C. A RAT",
+    "explanation": "Answer C is correct. Remote Access Trojans (RATs) are Trojans that are specifically designed to provide remote administrative access.",
+    "screenshot": null
+  },
+  {
+    "num": 89,
+    "original_status": "correct",
+    "original_user_answer": "D. Data sovereignty",
+    "domain": "3. Security Architecture",
+    "lesson": "Cloud and Virtualization Security \u2014 Cloud Security Issues",
+    "objectives": [
+      "3. Security Architecture \u2014 3.3. Compare and contrast concepts and strategies to protect data."
+    ],
+    "question": "Gregory is concerned about the impact of overlapping international data protection laws on his company\u2019s operations. What principle would best assist Gregory in assessing this situation?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Sovereign immunity"
+      },
+      {
+        "letter": "B",
+        "text": "Supremacy"
+      },
+      {
+        "letter": "C",
+        "text": "Jurisprudence"
+      },
+      {
+        "letter": "D",
+        "text": "Data sovereignty"
+      }
+    ],
+    "correct_answer": "D. Data sovereignty",
+    "explanation": "Answer D is correct. The principle of data sovereignty states that data is subject to the legal restrictions of any jurisdiction where it is collected, stored, or processed. Sovereign immunity, or crown immunity, is a legal doctrine whereby a sovereign or state cannot commit a legal wrong and is immune from civil suit or criminal prosecution. Supremacy is the quality or state of having more power, authority, or status than anyone else. Jurisprudence is the philosophy and theory of law. It is concerned primarily with what the law is and what it ought to be.",
+    "screenshot": null
+  },
+  {
+    "num": 90,
+    "original_status": "correct",
+    "original_user_answer": "D. Checksums are a small value used to detect errors, whereas hashes map to an arbitrarily sized output that is unique to each file hashed.",
+    "domain": "4. Security Operations",
+    "lesson": "Digital Forensics \u2014 Conducting Digital Forensics",
+    "objectives": [
+      "4. Security Operations \u2014 4.8. Explain appropriate incident response activities."
+    ],
+    "question": "What is the key difference between checksums and hashes?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hashes are reversible and can be used to generate the original file or data; checksums cannot be used to re-create the original file."
+      },
+      {
+        "letter": "B",
+        "text": "Checksums are unique to every file; hashes are not."
+      },
+      {
+        "letter": "C",
+        "text": "There is no difference\u2014checksums and hashes are the same."
+      },
+      {
+        "letter": "D",
+        "text": "Checksums are a small value used to detect errors, whereas hashes map to an arbitrarily sized output that is unique to each file hashed."
+      }
+    ],
+    "correct_answer": "D. Checksums are a small value used to detect errors, whereas hashes map to an arbitrarily sized output that is unique to each file hashed.",
+    "explanation": "Answer D is correct. A checksum is a computation that is used to determine whether a file or message has been changed, allowing error detection. A hash generates a unique value for a file and is a one-way function\u2014it cannot be reversed to re-create the original file.",
+    "screenshot": null
+  }
+]
